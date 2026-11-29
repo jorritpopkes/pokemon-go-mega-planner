@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:19:25+00:00",
+  "updated": "2026-11-29T14:22:43+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -125,20 +125,6 @@
       "bonus": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time.",
       "category": "raid",
       "source": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_38ea7cf4b129d3",
-      "name": "Clefable Super Mega Raid Day",
-      "start": "2026-11-28T14:00",
-      "end": "2026-11-28T17:00",
-      "types": [
-        "Fairy"
-      ],
-      "bonus": "An additional 5,000 Stardust from Super Mega Raid Battles; An additional 5,000 XP from Super Mega Raid Battles; Clefable caught from Super Mega Raids will have Mega Level 1 unlocked",
-      "category": "raid",
-      "source": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
