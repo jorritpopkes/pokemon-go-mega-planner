@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<title>Mega Planner V5.1 – zelfstandige versie maken</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Roboto,Arial,sans-serif}
+body{margin:0;min-height:100vh;background:linear-gradient(145deg,#17263b,#0b1423 72%);color:#eaf4fb;padding:20px 14px;line-height:1.55}
+main{max-width:620px;margin:6vh auto;background:#192940;border:1px solid #38536a;border-radius:17px;padding:22px}
+h1{font-size:1.6rem;line-height:1.3;margin:0 0 10px}p{color:#c6d9e7}
+button,.download{font:inherit;display:inline-block;padding:12px 16px;border-radius:12px;border:1px solid #60cfc0;background:#23665a;color:#fff;text-decoration:none;font-weight:700;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}.download{margin-top:12px;background:#385782;border-color:#7593c2}
+#status{margin-top:15px;white-space:pre-wrap;font-size:0.92rem}small{color:#b5c8d7}
+</style></head>
+<body><main><h1>Mega Planner V5.1</h1><p>Deze bouwer maakt een <b>zelfstandige V5.1-planner</b> op basis van V5.0 op jouw GitHub. Hij voegt ontbrekende, gecontroleerde evenementen van december 2026 toe.</p>
+<p>De planner blijft één HTML-bestand en gebruikt dezelfde opslag als V5.0. Het origineel op GitHub wordt niet aangepast.</p>
+<button id="build">Maak V5.1-planner</button><div id="status" role="status" aria-live="polite">Maak eerst het definitieve bestand. Daarna kun je het downloaden en uploaden op GitHub.</div><div id="download"></div>
+<p><small>Gecontroleerde aanvullingen: Wimpod, Starly, Bergmite, Delibird, Plusle en Minun Spotlight Hour, plus de twee fasen van Tropical Paradise. Aanvullingen voor december 2026; dit is geen garantie dat toekomstige externe brongegevens volledig zijn.</small></p></main>
+<script>
+'use strict';
+const BASE='https://raw.githubusercontent.com/jorritpopkes/pokemon-go-mega-planner/main/Pokemon_GO_Mega_Planner_V5_0.html';
+let objectUrl=null;
+const $=id=>document.getElementById(id);
+/* BEGIN VERIFIED V5.1 PATCH */
+// V5.1: dated, source-checked December 2026 supplement.
+// This is a finite correction, not a live replacement for the incomplete source.
+function verifiedDecemberEventsV51(){
+  const specifications=[
+    {id:'spotlight_wimpod',name:'Wimpod Spotlight Hour',start:'2026-12-03T18:00:00',end:'2026-12-03T19:00:00',wild:['Wimpod'],bonus:'2× Transfer Candy',source:'https://leekduck.com/events/pokemonspotlighthour2026-12-03/'},
+    {id:'spotlight_starly',name:'Starly Spotlight Hour',start:'2026-12-10T18:00:00',end:'2026-12-10T19:00:00',wild:['Starly'],bonus:'2× Catch Stardust',source:'https://leekduck.com/events/pokemonspotlighthour2026-12-10/'},
+    {id:'spotlight_bergmite',name:'Bergmite Spotlight Hour',start:'2026-12-17T18:00:00',end:'2026-12-17T19:00:00',wild:['Bergmite'],bonus:'2× Evolution XP',source:'https://leekduck.com/events/pokemonspotlighthour2026-12-17/'},
+    {id:'spotlight_delibird',name:'Delibird Spotlight Hour',start:'2026-12-24T18:00:00',end:'2026-12-24T19:00:00',wild:['Delibird'],bonus:'2× Catch XP',source:'https://leekduck.com/events/pokemonspotlighthour2026-12-24/'},
+    {id:'spotlight_plusle_minun',name:'Plusle and Minun Spotlight Hour',start:'2026-12-31T18:00:00',end:'2026-12-31T19:00:00',wild:['Plusle','Minun'],bonus:'2× Catch Candy',source:'https://leekduck.com/events/pokemonspotlighthour2026-12-31/'},
+    {id:'tropical_early',name:'Tropical Paradise (1–3 december)',start:'2026-12-01T10:00:00',end:'2026-12-04T10:00:00',wild:['Slowpoke','Shellder','Wingull','Slakoth','Snorlax'],bonus:'Aangekondigde wilde soorten; Snorlax is zeldzamer. Andere spawns mogelijk.',source:'https://pokemongo.com/news/tropical-paradise-2026',partial:true},
+    {id:'tropical_late',name:'Tropical Paradise (4–7 december)',start:'2026-12-04T10:00:00',end:'2026-12-07T20:00:00',wild:['Slowpoke','Shellder','Wingull','Slakoth','Snorlax','Hoppip','Lotad','Shroomish','Alolan Exeggutor'],bonus:'Extra wilde soorten vanaf 4 december 10.00 uur; Alolan Exeggutor en Snorlax zijn zeldzamer.',source:'https://pokemongo.com/news/tropical-paradise-2026',partial:true}
+  ];
+  const types={
+    Wimpod:['Water','Bug'],Starly:['Normal','Flying'],Bergmite:['Ice'],Delibird:['Ice','Flying'],
+    Plusle:['Electric'],Minun:['Electric'],Slowpoke:['Water','Psychic'],Shellder:['Water'],
+    Wingull:['Water','Flying'],Slakoth:['Normal'],Snorlax:['Normal'],Hoppip:['Grass','Flying'],
+    Lotad:['Water','Grass'],Shroomish:['Grass'],'Alolan Exeggutor':['Grass','Dragon']
+  };
+  return specifications.filter(s=>new Date(s.end).getTime()>=Date.now()-2*86400000).map(s=>{
+    const wildTypes=[...new Set(s.wild.flatMap(n=>types[n]||[]))];
+    return {schemaVersion:3,id:'v51_2026_'+s.id,name:s.name,
+      start:s.start,end:s.end,category:'event',source:s.source,types:wildTypes,wildTypes,
+      raidTypes:[],researchTypes:[],maxTypes:[],eggTypes:[],wildNames:s.wild.slice(),
+      raidNames:[],researchNames:[],maxNames:[],eggNames:[],unknownWild:[],
+      confidence:s.partial?'partial':'listed',catch:true,manual:false,
+      bonus:s.bonus,notes:'Bron gecontroleerd op 30 november 2026. Een aanvullende soortenlijst is niet altijd volledig; geen gewogen vangstkansen.',
+      v51Supplement:true,v51CheckedOn:'2026-11-30'};
+  });
+}
+function mergeVerifiedV51(items){
+  const verified=verifiedDecemberEventsV51();
+  const input=Array.isArray(items)?items:[];
+  const normalized=input.filter(e=>{
+    if(e.manual||String(e.id||'').startsWith('customevent_'))return true;
+    if(e.v51Supplement)return false; // always rebuild the finite corrections, never accumulate old copies
+    const name=String(e.name||'').toLowerCase(),start=String(e.start||'').slice(0,10);
+    if(name.includes('tropical paradise')&&start>='2026-12-01'&&start<='2026-12-07')return false;
+    return !verified.some(s=>s.id.startsWith('v51_2026_spotlight_')&&
+      start===String(s.start).slice(0,10)&&/spotlight hour/i.test(name)&&
+      s.wildNames.some(mon=>name.includes(mon.toLowerCase())));
+  });
+  return [...normalized,...verified].sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+}
+function verifiedCountV51(){
+  return db.events.filter(e=>e.v51Supplement&&dt(e.end)>=dayStart(new Date())).length;
+}
+
+/* END VERIFIED V5.1 PATCH */
+function installV51(base){
+  if(!base.includes('Mijn Mega Planner V5.0') || !base.includes('function flattenEventsV3(') || !base.includes('pogo-mega-planner-v1'))throw Error('Onverwachte V5.0-bron. Geen bestand gemaakt.');
+  const once=(from,to,desc)=>{let i=base.indexOf(from);if(i<0||base.indexOf(from,i+1)>=0)throw Error('Structuur veranderd bij '+desc);base=base.replace(from,to);};
+  // Use checked, finite corrections both when online and when starting offline.
+  once('async function syncFeed(){',verifiedDecemberEventsV51.toString()+'\n'+mergeVerifiedV51.toString()+'\n'+verifiedCountV51.toString()+'\nasync function syncFeed(){','evenementfuncties');
+  once('const upcoming=flattenEventsV3(raw);','const upcoming=mergeVerifiedV51(flattenEventsV3(raw));','livebron');
+  once('function isMainEvent(e){','function isMainEvent(e){if(e?.v51Supplement)return true;','supplementen in dagplanning');
+  once('db.events=db.events.map(safeLegacyV3);render();renderTrustV3();syncFeed();',
+       'db.events=mergeVerifiedV51(db.events.map(safeLegacyV3));render();renderTrustV3();syncFeed();','opstarten');
+  once('db.events=[...personal,...(saved.length?saved:backup)];','db.events=mergeVerifiedV51([...personal,...(saved.length?saved:backup)]);','reservebron');
+  once("$('feedStatus').textContent=message;","const v51Added=verifiedCountV51();if(v51Added)message+=' · '+v51Added+' gecontroleerde decemberaanvullingen';$('feedStatus').textContent=message;",'bronmelding');
+  once('Geen bevestigde wild-spawnevenementen voor de optimalisatie.','Geen bevestigde wilde Pokémon voor de optimalisatie. Dit betekent niet dat er geen evenementen zijn; controleer de evenementenkalender.','lege-dagmelding');
+  base=base.replace(/V5\.0/g,'V5.1');
+  const code=base.match(/<script>([\s\S]*?)<\/script>/i)?.[1];
+  if(!code)throw Error('JavaScript ontbreekt');
+  new Function(code);
+  for(const name of ['function buildPlanV31(','function speciesCoverageV43(','function mergeVerifiedV51(','function verifiedDecemberEventsV51('])if(!base.includes(name))throw Error('Plannerfunctie ontbreekt: '+name);
+  if(/fetch\(['"]\.\/Pokemon_GO_Mega_Planner_V3_2/.test(base))throw Error('Onverwachte oude HTML-afhankelijkheid');
+  return base;
+}
+async function build(){
+ $('build').disabled=true;$('download').replaceChildren();$('status').textContent='Bestaande V5.0 ophalen van GitHub…';
+ try{
+   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),25000);
+   let response;
+   try{response=await fetch(BASE+'?v51='+Date.now(),{cache:'no-store',signal:controller.signal});}finally{clearTimeout(timeout)}
+   if(!response.ok)throw Error('GitHub reageert met HTTP '+response.status);
+   const base=await response.text();
+   $('status').textContent='Evenementencorrecties toevoegen en JavaScript controleren…';
+   const result=installV51(base);
+   if(objectUrl)URL.revokeObjectURL(objectUrl);
+   const blob=new Blob([result],{type:'text/html;charset=utf-8'});
+   objectUrl=URL.createObjectURL(blob);
+   const a=document.createElement('a');a.className='download';a.href=objectUrl;
+   a.download='Pokemon_GO_Mega_Planner_V5_1.html';
+   a.textContent='Download Mega Planner V5.1';$('download').appendChild(a);
+   $('status').textContent='Geslaagd: '+Math.round(blob.size/1024)+' KB. Tik op Download Mega Planner V5.1. Je kunt V5.0 op GitHub behouden.';
+ }catch(err){$('status').textContent='Maken mislukt: '+String(err.message||err)+'\nJe huidige V5.0 blijft ongewijzigd.';}
+ finally{$('build').disabled=false;}
+}
+$('build').addEventListener('click',build);
+</script></body></html>
