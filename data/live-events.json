@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:05:24+00:00",
+  "updated": "2026-12-01T23:59:16+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -65,29 +65,6 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_5be62bd4897966",
-      "name": "Twilight Wishes",
-      "start": "2026-11-24T10:00",
-      "end": "2026-11-30T20:00",
-      "types": [
-        "Fairy",
-        "Psychic",
-        "Rock",
-        "Water",
-        "Bug",
-        "Poison",
-        "Dark",
-        "Fire",
-        "Electric",
-        "Ghost"
-      ],
-      "bonus": "2× Stardust for catching Pokémon; GO Pass Deluxe: 3× Stardust for catching Pokémon; Increased chance to become Lucky Friends",
-      "category": "event",
-      "source": "https://leekduck.com/events/twilight-wishes-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
       "id": "live_6f5c80e42be5a6",
       "name": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
       "start": "2026-11-24T22:00",
@@ -126,20 +103,6 @@
       "category": "raid",
       "source": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
       "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_187bf7599014eb",
-      "name": "Dynamax Cryogonal during Max Monday",
-      "start": "2026-11-30T06:00",
-      "end": "2026-11-30T21:00",
-      "types": [
-        "Ice"
-      ],
-      "bonus": "Dynamax Cryogonal may appear in Max Battles from November 30, 2026 through December 6, 2026.",
-      "category": "event",
-      "source": "https://leekduck.com/events/max-mondays-2026-11-30/",
-      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
