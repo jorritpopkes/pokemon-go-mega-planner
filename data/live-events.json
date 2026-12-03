@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-01T23:59:16+00:00",
+  "updated": "2026-12-03T05:13:55+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
-    {
-      "id": "live_bb72d3054c094e",
-      "name": "Twilight Trails",
-      "start": "2026-09-08T10:00",
-      "end": "2026-12-01T10:00",
-      "types": [],
-      "bonus": "2× Daily Adventure Incense duration; Increased XP and Stardust from hatching Eggs; Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts",
-      "category": "event",
-      "source": "https://leekduck.com/events/season-24-twilight-trails/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
     {
       "id": "live_2815b5d20ad46c",
       "name": "adidas × Pokémon Timed Research",
@@ -27,32 +15,6 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_d3936c8bab70c9",
-      "name": "GO Pass: November",
-      "start": "2026-11-03T10:00",
-      "end": "2026-12-01T10:00",
-      "types": [],
-      "bonus": "2× Daily Adventure Incense duration; Hold 10 more Gifts in your Item Bag; Hold up to 20 more Gifts in your Item Bag",
-      "category": "event",
-      "source": "https://leekduck.com/events/go-pass-november-2026/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_c13dc18735d79d",
-      "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-      "start": "2026-11-16T06:00",
-      "end": "2026-12-01T22:00",
-      "types": [
-        "Flying"
-      ],
-      "bonus": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
       "id": "live_f99f79d885038b",
       "name": "Pokémon GO and Duolingo Timed Research",
       "start": "2026-11-17T10:00",
@@ -63,47 +25,6 @@
       "source": "https://leekduck.com/events/duolingo-timed-research-2026/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_6f5c80e42be5a6",
-      "name": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
-      "start": "2026-11-24T22:00",
-      "end": "2026-12-01T22:00",
-      "types": [],
-      "bonus": "The Master League and Mega Catch Cup: Great League Edition will run from November 24, 2026, at 1:00 p.m. to December 1, 2026, at 1:00 p.m. PT.",
-      "category": "event",
-      "source": "https://leekduck.com/events/gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_e773d6f62eed18",
-      "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-      "start": "2026-11-25T06:00",
-      "end": "2026-12-01T22:00",
-      "types": [
-        "Psychic"
-      ],
-      "bonus": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles from November 25, 2026 to December 1, 2026.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_a05dea9b67d570",
-      "name": "Mega Metagross in Mega Raids",
-      "start": "2026-11-25T06:00",
-      "end": "2026-12-01T22:00",
-      "types": [
-        "Steel",
-        "Psychic"
-      ],
-      "bonus": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
       "id": "live_a63c4ea016482e",
