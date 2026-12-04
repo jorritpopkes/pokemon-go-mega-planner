@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:13:55+00:00",
+  "updated": "2026-12-04T06:05:51+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -27,15 +27,200 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_a63c4ea016482e",
-      "name": "Max Battle Day",
+      "id": "live_0db2e6e58cadaf",
+      "name": "Daydream Destinations",
+      "start": "2026-12-01T10:00",
+      "end": "2027-03-01T10:00",
+      "types": [],
+      "bonus": "2× Daily Adventure Incense duration; 2× Friendship bonus damage in raids; Increased XP and Stardust from hatching Eggs",
+      "category": "event",
+      "source": "https://leekduck.com/events/season-25-daydream-destinations/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_843051a0812669",
+      "name": "GO Pass: December",
+      "start": "2026-12-01T10:00",
+      "end": "2027-01-05T10:00",
+      "types": [],
+      "bonus": "1.5× XP from increasing Friendship levels; 2× Daily Adventure Incense duration; 2× Friendship bonus damage in raids",
+      "category": "event",
+      "source": "https://leekduck.com/events/go-pass-december-2026/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_2954a66835db1d",
+      "name": "Tropical Paradise",
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-07T20:00",
+      "types": [],
+      "bonus": "2× Raid XP; 5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once",
+      "category": "event",
+      "source": "https://leekduck.com/events/tropical-paradise-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_7a7ce175534137",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+      "start": "2026-12-01T22:00",
+      "end": "2026-12-08T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 1, 2026, at 1:00 p.m. to December 8, 2026, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_7b352980078680",
+      "name": "Mega Slowbro in Mega Raids",
+      "start": "2026-12-02T06:00",
+      "end": "2026-12-08T22:00",
+      "types": [],
+      "bonus": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_65e79bccb6022a",
+      "name": "Regidrago in 5-star Raid Battles",
+      "start": "2026-12-02T06:00",
+      "end": "2026-12-08T22:00",
+      "types": [],
+      "bonus": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_4f2afa50eee543",
+      "name": "Shadow Dialga in Shadow Raids",
+      "start": "2026-12-02T06:00",
+      "end": "2027-01-05T22:00",
+      "types": [
+        "Steel",
+        "Dragon"
+      ],
+      "bonus": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_f3c5318f02fac0",
+      "name": "Wimpod Spotlight Hour",
+      "start": "2026-12-03T18:00",
+      "end": "2026-12-03T19:00",
+      "types": [],
+      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_cc7152e8728303",
+      "name": "Gigantamax Inteleon Max Battle Day",
       "start": "2026-12-05T14:00",
       "end": "2026-12-05T17:00",
       "types": [],
-      "bonus": "The Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm. Stay tuned for more details.",
+      "bonus": "1/4 Adventuring distance to receive Max Particles**; 2× Max Particles from exploring*; 2× XP from Max Battles",
       "category": "event",
-      "source": "https://leekduck.com/events/max-battle-day-december-2026/",
+      "source": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
       "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_2e971a64d89477",
+      "name": "Dynamax Deino during Max Monday",
+      "start": "2026-12-07T06:00",
+      "end": "2026-12-07T21:00",
+      "types": [],
+      "bonus": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2026-12-07/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_a7504d1dd68967",
+      "name": "Pokémon Champions Celebration Event 2026",
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-14T20:00",
+      "types": [
+        "Grass"
+      ],
+      "bonus": "2× Candy for catching Pokémon*; 3,000 additional XP from completing Raid Battles; 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_bc1d6949b9b857",
+      "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+      "start": "2026-12-08T22:00",
+      "end": "2026-12-15T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition and Mountain Cup: Great League Edition will run from December 8, 2026, at 1:00 p.m. to December 15, 2026, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_f835512f343fe1",
+      "name": "Mega Gengar in Mega Raids",
+      "start": "2026-12-09T06:00",
+      "end": "2026-12-15T22:00",
+      "types": [],
+      "bonus": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_f46fa37c5397d6",
+      "name": "Pokémon Champions Celebration 5-star Raid Battles",
+      "start": "2026-12-09T06:00",
+      "end": "2026-12-15T22:00",
+      "types": [],
+      "bonus": "As part of the Pokémon Champions Celebration Event, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will have scheduled appearances in five-star raid battles from December 9, 2026 to Dece",
+      "category": "raid",
+      "source": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_c42547fbee6b6c",
+      "name": "Unannounced Raid Hour",
+      "start": "2026-12-09T18:00",
+      "end": "2026-12-09T19:00",
+      "types": [],
+      "bonus": "A Raid Hour is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured raid boss has not been announced yet. During this hour there will be an increased number of five-star raids.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20261209/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_de24610a4e7a9c",
+      "name": "Starly Spotlight Hour",
+      "start": "2026-12-10T18:00",
+      "end": "2026-12-10T19:00",
+      "types": [],
+      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
+      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -72,14 +257,184 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
-      "id": "live_fa9bdcd68c20fb",
-      "name": "Raid Day",
-      "start": "2026-12-19T14:00",
-      "end": "2026-12-19T17:00",
+      "id": "live_3f2d33b31179e9",
+      "name": "Dynamax Eevee during Max Monday",
+      "start": "2026-12-14T06:00",
+      "end": "2026-12-14T21:00",
       "types": [],
-      "bonus": "The Raid Day event will take place on December 19, 2026 from 2 pm to 5 pm. Stay tuned for more details.",
+      "bonus": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2026-12-14/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_17059127e9a044",
+      "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+      "start": "2026-12-15T10:00",
+      "end": "2026-12-21T20:00",
+      "types": [],
+      "bonus": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!",
+      "category": "event",
+      "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_c559fb253aa22f",
+      "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "start": "2026-12-15T22:00",
+      "end": "2026-12-22T22:00",
+      "types": [],
+      "bonus": "The Ultra League: Mega Edition and Holiday Cup: Great League Edition will run from December 15, 2026, at 1:00 p.m. to December 22, 2026, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_7f585908b6a506",
+      "name": "Ho-Oh in 5-star Raid Battles",
+      "start": "2026-12-16T06:00",
+      "end": "2026-12-22T22:00",
+      "types": [],
+      "bonus": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.",
       "category": "raid",
-      "source": "https://leekduck.com/events/raid-day-december-2026/",
+      "source": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_21bc3abf49f277",
+      "name": "Mega Skarmory in Mega Raids",
+      "start": "2026-12-16T06:00",
+      "end": "2026-12-22T22:00",
+      "types": [],
+      "bonus": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_377f7230720623",
+      "name": "Ho-Oh Raid Hour",
+      "start": "2026-12-16T18:00",
+      "end": "2026-12-16T19:00",
+      "types": [],
+      "bonus": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20261216/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_3f20fdb5f895d0",
+      "name": "Bergmite Spotlight Hour",
+      "start": "2026-12-17T18:00",
+      "end": "2026-12-17T19:00",
+      "types": [],
+      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_94c2b0eb36ab3a",
+      "name": "Clone Special Raid Day",
+      "start": "2026-12-19T00:00",
+      "end": "2026-12-19T23:59",
+      "types": [],
+      "bonus": "2× Stardust from Raid Battles; 50% more XP from Raid Battles; Increased chance to get Rare Candy XL from Raid Battles",
+      "category": "raid",
+      "source": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_3bc0195b61944c",
+      "name": "Dynamax Alolan Sandshrew during Max Monday",
+      "start": "2026-12-21T06:00",
+      "end": "2026-12-21T21:00",
+      "types": [],
+      "bonus": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2026-12-21/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_432fd373601910",
+      "name": "Winter Holiday 2026",
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-28T20:00",
+      "types": [
+        "Ice"
+      ],
+      "bonus": "1.5× XP from Raid Battles; 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event; GO Pass Deluxe: 2× Stardust from opening Gifts",
+      "category": "event",
+      "source": "https://leekduck.com/events/winter-holiday-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_9b2fd5b469531b",
+      "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+      "start": "2026-12-22T22:00",
+      "end": "2026-12-29T22:00",
+      "types": [],
+      "bonus": "The Master League: Mega Edition and Holiday Cup: Great League Edition will run from December 22, 2026, at 1:00 p.m. to December 29, 2026, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_83e5486f9023d1",
+      "name": "Lugia in 5-star Raid Battles",
+      "start": "2026-12-23T06:00",
+      "end": "2026-12-29T22:00",
+      "types": [],
+      "bonus": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_520e0fff8bbfb3",
+      "name": "Mega Glalie in Mega Raids",
+      "start": "2026-12-23T06:00",
+      "end": "2026-12-29T22:00",
+      "types": [],
+      "bonus": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_ed3ebdf76d9e18",
+      "name": "Lugia Raid Hour",
+      "start": "2026-12-23T18:00",
+      "end": "2026-12-23T19:00",
+      "types": [],
+      "bonus": "A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20261223/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_b781be70a90c53",
+      "name": "Delibird Spotlight Hour",
+      "start": "2026-12-24T18:00",
+      "end": "2026-12-24T19:00",
+      "types": [],
+      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -96,6 +451,94 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_3756a8b45ffc43",
+      "name": "Dynamax Magikarp during Max Monday",
+      "start": "2026-12-28T06:00",
+      "end": "2026-12-28T21:00",
+      "types": [],
+      "bonus": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2026-12-28/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_7b283978756a18",
+      "name": "New Year's 2027",
+      "start": "2026-12-29T10:00",
+      "end": "2027-01-04T20:00",
+      "types": [],
+      "bonus": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
+      "category": "event",
+      "source": "https://leekduck.com/events/new-years-2027/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_1811ce9c624077",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+      "start": "2026-12-29T22:00",
+      "end": "2027-01-05T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 29, 2026, at 1:00 p.m. to January 5, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_83db7e5e43b3f9",
+      "name": "Mega Falinks in Mega Raids",
+      "start": "2026-12-30T06:00",
+      "end": "2027-01-05T22:00",
+      "types": [],
+      "bonus": "Mega Falinks will be in Mega Raids from December 30, 2026 at 6 am to January 5, 2027 at 10 pm local time.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_3be9649322d059",
+      "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+      "start": "2026-12-30T06:00",
+      "end": "2027-01-05T22:00",
+      "types": [
+        "Flying"
+      ],
+      "bonus": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_202a5814efde1b",
+      "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+      "start": "2026-12-30T18:00",
+      "end": "2026-12-30T19:00",
+      "types": [
+        "Flying"
+      ],
+      "bonus": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20261230/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_92b211d2a362b0",
+      "name": "Plusle and Minun Spotlight Hour",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T19:00",
+      "types": [],
+      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_0ea91dbb3f7da8",
       "name": "January Community Day Classic",
       "start": "2027-01-02T14:00",
@@ -105,6 +548,18 @@
       "category": "event",
       "source": "https://leekduck.com/events/january-communitydayclassic2027/",
       "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_064b4c74a2f2aa",
+      "name": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
+      "start": "2027-01-05T22:00",
+      "end": "2027-01-12T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition and Fighting Cup: Great League Edition will run from January 5, 2027, at 1:00 p.m. to January 12, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
+      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -120,6 +575,30 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_cebd884f17a5c3",
+      "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+      "start": "2027-01-12T10:00",
+      "end": "2027-01-18T20:00",
+      "types": [],
+      "bonus": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!",
+      "category": "event",
+      "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_bd8574007c3e65",
+      "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
+      "start": "2027-01-12T22:00",
+      "end": "2027-01-19T22:00",
+      "types": [],
+      "bonus": "The Ultra League: Mega Edition and Jungle Cup: Great League Edition will run from January 12, 2027, at 1:00 p.m. to January 19, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_b21f5cfddcc283",
       "name": "January Community Day",
       "start": "2027-01-16T14:00",
@@ -132,6 +611,18 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_5e224821bbb1da",
+      "name": "Master League: Mega Edition and Master League | Daydream Destinations",
+      "start": "2027-01-19T22:00",
+      "end": "2027-01-26T22:00",
+      "types": [],
+      "bonus": "The Master League: Mega Edition and Master League will run from January 19, 2027, at 1:00 p.m. to January 26, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_57b0d1514a81cc",
       "name": "Max Battle Day",
       "start": "2027-01-23T14:00",
@@ -140,6 +631,30 @@
       "bonus": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
       "category": "event",
       "source": "https://leekduck.com/events/max-battle-day-january-2027/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_09004a2095b8fa",
+      "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+      "start": "2027-01-26T10:00",
+      "end": "2027-02-01T20:00",
+      "types": [],
+      "bonus": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!",
+      "category": "event",
+      "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_a89e6121b74d35",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+      "start": "2027-01-26T22:00",
+      "end": "2027-02-02T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from January 26, 2027, at 1:00 p.m. to February 2, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -156,6 +671,18 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_b4812791c2d9b9",
+      "name": "Great League: Mega Edition and Master League | Daydream Destinations",
+      "start": "2027-02-02T22:00",
+      "end": "2027-02-09T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition and Master League will run from February 2, 2027, at 1:00 p.m. to February 9, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_16acbbb6ff162a",
       "name": "February Community Day",
       "start": "2027-02-06T14:00",
@@ -165,6 +692,18 @@
       "category": "event",
       "source": "https://leekduck.com/events/february-communityday2027/",
       "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_88cc93e95abfec",
+      "name": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+      "start": "2027-02-09T22:00",
+      "end": "2027-02-16T22:00",
+      "types": [],
+      "bonus": "The Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup will run from February 9, 2027, at 1:00 p.m. to February 16, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
+      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -180,40 +719,119 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_ee12b59e4e010f",
-      "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
-      "start": "2027-02-18T17:00",
-      "end": "2027-02-21T16:59",
+      "id": "live_03574b608e6a07",
+      "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+      "start": "2027-02-16T10:00",
+      "end": "2027-02-21T20:00",
       "types": [],
-      "bonus": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon.",
+      "bonus": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!",
+      "category": "event",
+      "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_e74096446e46de",
+      "name": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+      "start": "2027-02-16T22:00",
+      "end": "2027-02-23T22:00",
+      "types": [],
+      "bonus": "The Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup will run from February 16, 2027, at 1:00 p.m. to February 23, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_5e7679af57d46b",
+      "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "start": "2027-02-19T02:00",
+      "end": "2027-02-21T10:00",
+      "types": [
+        "Grass",
+        "Rock"
+      ],
+      "bonus": "1/2 Hatch Distance for Eggs placed in Incubators during the event; 1/2 Stardust cost for trades; Increased chance of encountering Shiny Pokémon",
       "category": "event",
       "source": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
-      "id": "live_df12becbd9ca39",
+      "id": "live_6c9d40a95367f3",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "start": "2027-02-19T10:00",
+      "end": "2027-02-21T12:00",
+      "types": [
+        "Fairy",
+        "Psychic",
+        "Rock",
+        "Dark"
+      ],
+      "bonus": "2× Candy for catching Pokémon; Additional 5,000 XP from completed raids",
+      "category": "event",
+      "source": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_a5b8cf2f0b7889",
       "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
-      "start": "2027-02-19T09:00",
-      "end": "2027-02-22T08:59",
-      "types": [],
-      "bonus": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon.",
+      "start": "2027-02-19T18:00",
+      "end": "2027-02-22T02:00",
+      "types": [
+        "Grass",
+        "Rock"
+      ],
+      "bonus": "1/2 Hatch Distance for Eggs placed in Incubators during the event; 1/2 Stardust cost for trades; Increased chance of encountering Shiny Pokémon",
       "category": "event",
       "source": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_9be433639dcc5c",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+      "start": "2027-02-20T03:00",
+      "end": "2027-02-22T05:00",
+      "types": [
+        "Fairy",
+        "Psychic",
+        "Rock",
+        "Dark"
+      ],
+      "bonus": "2× Candy for catching Pokémon; Additional 5,000 XP from completed raids",
+      "category": "event",
+      "source": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_01203005763f3d",
+      "name": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+      "start": "2027-02-23T22:00",
+      "end": "2027-03-02T22:00",
+      "types": [],
+      "bonus": "The Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition will run from February 23, 2027, at 1:00 p.m. to March 2, 2027, at 1:00 p.m. PT.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_801164e5d048e9",
+      "id": "live_eafafe37251773",
       "name": "Pokémon GO Tour: Alola - Global 2027",
-      "start": "2027-02-27T00:00",
-      "end": "2027-02-28T23:59",
-      "types": [],
-      "bonus": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon.",
+      "start": "2027-02-27T10:00",
+      "end": "2027-02-28T18:00",
+      "types": [
+        "Grass",
+        "Rock"
+      ],
+      "bonus": "1/2 Stardust cost for trades; Double Incense duration during event hours; Increased chance of encountering Shiny Pokémon during event hours",
       "category": "event",
       "source": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     }
   ]
 }
