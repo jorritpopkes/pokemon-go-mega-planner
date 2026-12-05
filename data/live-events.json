@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:05:51+00:00",
+  "updated": "2026-12-05T14:29:48+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -112,18 +112,6 @@
       "source": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_f3c5318f02fac0",
-      "name": "Wimpod Spotlight Hour",
-      "start": "2026-12-03T18:00",
-      "end": "2026-12-03T19:00",
-      "types": [],
-      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
-      "category": "event",
-      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
       "id": "live_cc7152e8728303",
@@ -439,14 +427,14 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_05d10aea67f819",
-      "name": "Hatch Day",
+      "id": "live_4d88796c19963a",
+      "name": "Chingling Hatch Day",
       "start": "2026-12-26T11:00",
       "end": "2026-12-26T17:00",
       "types": [],
-      "bonus": "The Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm. Stay tuned for more details.",
+      "bonus": "1/2 Egg Hatch Distance*; 1/4 Egg Hatch Distance*; 2× Candy from hatching Eggs*",
       "category": "event",
-      "source": "https://leekduck.com/events/hatch-day-december-2026/",
+      "source": "https://leekduck.com/events/chingling-hatch-day-2026/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -830,6 +818,21 @@
       "bonus": "1/2 Stardust cost for trades; Double Incense duration during event hours; Increased chance of encountering Shiny Pokémon during event hours",
       "category": "event",
       "source": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_ed769de623adc2",
+      "name": "Minior Showers: Eta Aquariids 2027",
+      "start": "2027-05-03T17:00",
+      "end": "2027-05-08T23:59",
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "bonus": "Increased Stardust for catching Minior; Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day",
+      "category": "event",
+      "source": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     }
