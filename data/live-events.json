@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:30:39+00:00",
+  "updated": "2026-12-07T17:13:15+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -112,18 +112,6 @@
       "source": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_cc7152e8728303",
-      "name": "Gigantamax Inteleon Max Battle Day",
-      "start": "2026-12-05T14:00",
-      "end": "2026-12-05T17:00",
-      "types": [],
-      "bonus": "1/4 Adventuring distance to receive Max Particles**; 2× Max Particles from exploring*; 2× XP from Max Battles",
-      "category": "event",
-      "source": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
       "id": "live_2e971a64d89477",
