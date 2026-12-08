@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:13:15+00:00",
+  "updated": "2026-12-08T16:52:24+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -176,12 +176,12 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_c42547fbee6b6c",
-      "name": "Unannounced Raid Hour",
+      "id": "live_869a4b726a1942",
+      "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
       "start": "2026-12-09T18:00",
       "end": "2026-12-09T19:00",
       "types": [],
-      "bonus": "A Raid Hour is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured raid boss has not been announced yet. During this hour there will be an increased number of five-star raids.",
+      "bonus": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star ",
       "category": "raid",
       "source": "https://leekduck.com/events/raidhour20261209/",
       "catch": true,
@@ -444,10 +444,10 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00",
       "types": [],
-      "bonus": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
+      "bonus": "Increased chance to encounter Shiny Abra; Shiny Aipom; and Shiny Popplio from Field Research and Timed Research",
       "category": "event",
       "source": "https://leekduck.com/events/new-years-2027/",
-      "catch": false,
+      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
