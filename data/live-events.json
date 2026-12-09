@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:52:24+00:00",
+  "updated": "2026-12-09T19:05:38+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -48,18 +48,6 @@
       "category": "event",
       "source": "https://leekduck.com/events/go-pass-december-2026/",
       "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_2954a66835db1d",
-      "name": "Tropical Paradise",
-      "start": "2026-12-01T10:00",
-      "end": "2026-12-07T20:00",
-      "types": [],
-      "bonus": "2× Raid XP; 5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once",
-      "category": "event",
-      "source": "https://leekduck.com/events/tropical-paradise-2026/",
-      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -112,18 +100,6 @@
       "source": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_2e971a64d89477",
-      "name": "Dynamax Deino during Max Monday",
-      "start": "2026-12-07T06:00",
-      "end": "2026-12-07T21:00",
-      "types": [],
-      "bonus": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026.",
-      "category": "event",
-      "source": "https://leekduck.com/events/max-mondays-2026-12-07/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
       "id": "live_a7504d1dd68967",
