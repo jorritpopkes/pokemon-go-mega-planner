@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Mijn Mega Planner V5.2 • Pokémon GO</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Roboto,Arial,sans-serif}
+body{margin:0;min-height:100vh;background:#0b1423;color:#eaf4fb;display:grid;place-items:center;padding:20px}
+main{width:min(90vw,540px);padding:24px;border:1px solid #38536a;border-radius:16px;background:#192940}
+h1{font-size:1.55rem}p{color:#c6d9e7}#status{white-space:pre-wrap}
+</style>
+</head>
+<body>
+<main><h1>Mega Planner V5.2</h1>
+<p id="status" role="status" aria-live="polite">De planner wordt geladen…</p>
+<p>Internet is nodig om de bestaande V5.1-code op te halen. Je Mega-registraties blijven in je eigen browser opgeslagen.</p>
+</main>
+<script>
+
+'use strict';
+const BASE='https://raw.githubusercontent.com/jorritpopkes/pokemon-go-mega-planner/main/Pokemon_GO_Mega_Planner_V5_1.html';
+let objectUrl=null;
+const $=id=>document.getElementById(id);
+
+/* BEGIN V5.2 PATCH */
+function communityDaysV52(){
+  const source='https://pokemongo.com/news/community-day-december-2026';
+  const specifications=[
+    {date:'2026-12-12',label:'Zaterdag 12 december',wild:['Vulpix','Alolan Vulpix','Grookey','Scorbunny','Lechonk','Tinkatink','Piplup'],rare:['Piplup']},
+    {date:'2026-12-13',label:'Zondag 13 december',wild:['Zorua','Pawniard','Sobble','Nickit','Frigibax','Gible','Deino'],rare:['Gible','Deino']}
+  ];
+  const bySpecies={
+    'Vulpix':['Fire'],'Alolan Vulpix':['Ice'],'Grookey':['Grass'],
+    'Scorbunny':['Fire'],'Lechonk':['Normal'],'Tinkatink':['Fairy','Steel'],'Piplup':['Water'],
+    'Zorua':['Dark'],'Pawniard':['Dark','Steel'],'Sobble':['Water'],
+    'Nickit':['Dark'],'Frigibax':['Dragon','Ice'],'Gible':['Dragon','Ground'],'Deino':['Dark','Dragon']
+  };
+  return specifications.map(s=>{
+    const wildTypes=[...new Set(s.wild.flatMap(name=>bySpecies[name]||[]))];
+    return {schemaVersion:3,id:'v52_community_day_'+s.date,name:'December Community Day 2026 – '+s.label,
+      start:s.date+'T14:00',end:s.date+'T17:00',category:'event',source,
+      types:wildTypes.slice(),wildTypes,raidTypes:[],researchTypes:[],maxTypes:[],eggTypes:[],
+      wildNames:s.wild.slice(),raidNames:[],researchNames:[],maxNames:[],eggNames:[],unknownWild:[],
+      confidence:'listed',catch:true,manual:false,
+      bonus:'2× vang-Candy; 2× kans op Candy XL (trainerlevel 31+); 2× vang-XP en Stardust. Zeldzamere spawns: '+s.rare.join(', ')+'.',
+      notes:'Voornaamste spawns van '+s.label+' tussen 14.00–17.00. Van 09.00–21.00 kunnen op beide dagen ook soorten uit de andere dag verschijnen. Zeldzamere soorten tellen in de planner niet naar spawnfrequentie gewogen mee.',
+      v52Supplement:true,v52CheckedOn:'2026-12-11'};
+  });
+}
+function mergeCommunityDaysV52(items){
+  const input=Array.isArray(items)?items:[];
+  const clean=input.filter(e=>{
+    if(e.manual||String(e.id||'').startsWith('customevent_'))return true;
+    if(e.v52Supplement)return false;
+    const name=String(e.name||''),id=String(e.id||'');
+    const original=/december community day 2026|community day.*december 2026/i.test(name) ||
+      /^live3_december-community-day-2026/.test(id);
+    const start=String(e.start||''),end=String(e.end||'');
+    if(original&&start.slice(0,10)<='2026-12-13'&&end.slice(0,10)>='2026-12-12')return false;
+    return true;
+  });
+  return [...clean,...communityDaysV52()].sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+}
+/* END V5.2 PATCH */
+
+function installV52(base){
+  if(!base.includes('Mijn Mega Planner V5.1')||
+     !base.includes('function mergeVerifiedV51(')||
+     !base.includes("const KEY='pogo-mega-planner-v1'"))
+    throw Error('Onverwachte bron. Alleen de zelfstandige V5.1 wordt ondersteund.');
+  const once=(from,to,label)=>{
+    const at=base.indexOf(from);
+    if(at<0||base.indexOf(from,at+1)>=0)throw Error('Kan '+label+' niet veilig aanpassen.');
+    base=base.replace(from,to);
+  };
+  once('async function syncFeed(){',
+       communityDaysV52.toString()+'\n'+mergeCommunityDaysV52.toString()+'\nasync function syncFeed(){',
+       'Community Day-functies');
+  once('const upcoming=mergeVerifiedV51(flattenEventsV3(raw));',
+       'const upcoming=mergeCommunityDaysV52(mergeVerifiedV51(flattenEventsV3(raw)));',
+       'live-evenementen');
+  once('db.events=mergeVerifiedV51([...personal,...(saved.length?saved:backup)]);',
+       'db.events=mergeCommunityDaysV52(mergeVerifiedV51([...personal,...(saved.length?saved:backup)]));',
+       'reserve-evenementen');
+  once('db.events=mergeVerifiedV51(db.events.map(safeLegacyV3));render();renderTrustV3();syncFeed();',
+       'db.events=mergeCommunityDaysV52(mergeVerifiedV51(db.events.map(safeLegacyV3)));render();renderTrustV3();syncFeed();',
+       'opstart-evenementen');
+  once('if(types.length>9)return false;',
+       "if(types.length>9&&!/community day/i.test(e.name))return false;",
+       'Community Day-filter');
+  base=base.replace(/V5\.1/g,'V5.2');
+  const code=base.match(/<script>([\s\S]*?)<\/script>/i)?.[1];
+  if(!code)throw Error('De planner bevat geen herkenbare JavaScript.');
+  new Function(code);
+  for(const name of ['function buildPlanV31(','function speciesCoverageV43(','function communityDaysV52(','function mergeCommunityDaysV52('])
+    if(!base.includes(name))throw Error('Ontbrekende functie: '+name);
+  if(!base.includes('v52_community_day_')||
+     !base.includes("2026-12-12")||!base.includes("2026-12-13"))
+    throw Error('Community Day-correctie niet volledig.');
+  return base;
+}
+
+async function startPlanner(){
+  const status=document.getElementById('status');
+  try{
+    status.textContent='V5.2 wordt geopend…';
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),25000);
+    let response;
+    try{response=await fetch(BASE+'?direct_v52=1',{cache:'no-store',signal:controller.signal});}
+    finally{clearTimeout(timeout)}
+    if(!response.ok)throw Error('GitHub HTTP '+response.status);
+    const base=await response.text();
+    const result=installV52(base);
+    // De normale planner wordt in dezelfde pagina en onder dezelfde domein-opslag geopend.
+    document.open();
+    document.write(result);
+    document.close();
+  }catch(err){
+    status.textContent='V5.2 kon niet worden geladen: '+String(err.message||err)+
+      '. Controleer je internetverbinding en open het bestand opnieuw. V5.1 blijft onveranderd.';
+  }
+}
+startPlanner();
+
+</script>
+</body>
+</html>
