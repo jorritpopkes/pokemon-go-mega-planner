@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Mega Planner V5.2 – Community Day-correctie</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Roboto,Arial,sans-serif}
+body{margin:0;min-height:100vh;background:linear-gradient(145deg,#17263b,#0b1423 72%);color:#eaf4fb;padding:20px 14px;line-height:1.55}
+main{max-width:640px;margin:6vh auto;background:#192940;border:1px solid #38536a;border-radius:17px;padding:22px}
+h1{font-size:1.6rem;line-height:1.3;margin:0 0 10px}
+p{color:#c6d9e7}button,.download{font:inherit;display:inline-block;padding:12px 16px;border-radius:12px;border:1px solid #60cfc0;background:#23665a;color:#fff;text-decoration:none;font-weight:700;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}.download{margin-top:12px;background:#385782;border-color:#7593c2}
+#status{margin-top:15px;white-space:pre-wrap;font-size:0.92rem}small{color:#b5c8d7}
+</style>
+</head>
+<body>
+<main>
+<h1>Mega Planner V5.2</h1>
+<p>Deze bouwer haalt jouw V5.1-planner van GitHub op en voegt de <b>Community Day van 12 en 13 december 2026</b> correct toe. Beide dagen krijgen hun eigen Pokémon-lijst en speelmoment van 14.00 tot 17.00 uur.</p>
+<p>De bestaande gegevensopslag, Mega's, cooldowns en geschiedenis blijven ongewijzigd. Dit programma registreert geen Mega Evolution.</p>
+<button type="button" id="build">Maak V5.2-planner</button>
+<div id="status" role="status" aria-live="polite">Tik op de knop om een zelfstandige V5.2-planner te maken.</div>
+<div id="download"></div>
+<p><small>Gecontroleerd op 11 december 2026 aan de hand van de officiële Community Day-aankondiging. Andere decemberaanvullingen uit V5.1 blijven behouden. De voortgang in je browser wordt niet meegenomen in de bouwer; die wordt in de planner zelf opgeslagen onder dezelfde sleutel als V5.1.</small></p>
+</main>
+<script>
+'use strict';
+const BASE='https://raw.githubusercontent.com/jorritpopkes/pokemon-go-mega-planner/main/Pokemon_GO_Mega_Planner_V5_1.html';
+let objectUrl=null;
+const $=id=>document.getElementById(id);
+
+/* BEGIN V5.2 PATCH */
+function communityDaysV52(){
+  const source='https://pokemongo.com/news/community-day-december-2026';
+  const specifications=[
+    {date:'2026-12-12',label:'Zaterdag 12 december',wild:['Vulpix','Alolan Vulpix','Grookey','Scorbunny','Lechonk','Tinkatink','Piplup'],rare:['Piplup']},
+    {date:'2026-12-13',label:'Zondag 13 december',wild:['Zorua','Pawniard','Sobble','Nickit','Frigibax','Gible','Deino'],rare:['Gible','Deino']}
+  ];
+  const bySpecies={
+    'Vulpix':['Fire'],'Alolan Vulpix':['Ice'],'Grookey':['Grass'],
+    'Scorbunny':['Fire'],'Lechonk':['Normal'],'Tinkatink':['Fairy','Steel'],'Piplup':['Water'],
+    'Zorua':['Dark'],'Pawniard':['Dark','Steel'],'Sobble':['Water'],
+    'Nickit':['Dark'],'Frigibax':['Dragon','Ice'],'Gible':['Dragon','Ground'],'Deino':['Dark','Dragon']
+  };
+  return specifications.map(s=>{
+    const wildTypes=[...new Set(s.wild.flatMap(name=>bySpecies[name]||[]))];
+    return {schemaVersion:3,id:'v52_community_day_'+s.date,name:'December Community Day 2026 – '+s.label,
+      start:s.date+'T14:00',end:s.date+'T17:00',category:'event',source,
+      types:wildTypes.slice(),wildTypes,raidTypes:[],researchTypes:[],maxTypes:[],eggTypes:[],
+      wildNames:s.wild.slice(),raidNames:[],researchNames:[],maxNames:[],eggNames:[],unknownWild:[],
+      confidence:'listed',catch:true,manual:false,
+      bonus:'2× vang-Candy; 2× kans op Candy XL (trainerlevel 31+); 2× vang-XP en Stardust. Zeldzamere spawns: '+s.rare.join(', ')+'.',
+      notes:'Voornaamste spawns van '+s.label+' tussen 14.00–17.00. Van 09.00–21.00 kunnen op beide dagen ook soorten uit de andere dag verschijnen. Zeldzamere soorten tellen in de planner niet naar spawnfrequentie gewogen mee.',
+      v52Supplement:true,v52CheckedOn:'2026-12-11'};
+  });
+}
+function mergeCommunityDaysV52(items){
+  const input=Array.isArray(items)?items:[];
+  const clean=input.filter(e=>{
+    if(e.manual||String(e.id||'').startsWith('customevent_'))return true;
+    if(e.v52Supplement)return false;
+    const name=String(e.name||''),id=String(e.id||'');
+    const original=/december community day 2026|community day.*december 2026/i.test(name) ||
+      /^live3_december-community-day-2026/.test(id);
+    const start=String(e.start||''),end=String(e.end||'');
+    if(original&&start.slice(0,10)<='2026-12-13'&&end.slice(0,10)>='2026-12-12')return false;
+    return true;
+  });
+  return [...clean,...communityDaysV52()].sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+}
+/* END V5.2 PATCH */
+
+function installV52(base){
+  if(!base.includes('Mijn Mega Planner V5.1')||
+     !base.includes('function mergeVerifiedV51(')||
+     !base.includes("const KEY='pogo-mega-planner-v1'"))
+    throw Error('Onverwachte bron. Alleen de zelfstandige V5.1 wordt ondersteund.');
+  const once=(from,to,label)=>{
+    const at=base.indexOf(from);
+    if(at<0||base.indexOf(from,at+1)>=0)throw Error('Kan '+label+' niet veilig aanpassen.');
+    base=base.replace(from,to);
+  };
+  once('async function syncFeed(){',
+       communityDaysV52.toString()+'\n'+mergeCommunityDaysV52.toString()+'\nasync function syncFeed(){',
+       'Community Day-functies');
+  once('const upcoming=mergeVerifiedV51(flattenEventsV3(raw));',
+       'const upcoming=mergeCommunityDaysV52(mergeVerifiedV51(flattenEventsV3(raw)));',
+       'live-evenementen');
+  once('db.events=mergeVerifiedV51([...personal,...(saved.length?saved:backup)]);',
+       'db.events=mergeCommunityDaysV52(mergeVerifiedV51([...personal,...(saved.length?saved:backup)]));',
+       'reserve-evenementen');
+  once('db.events=mergeVerifiedV51(db.events.map(safeLegacyV3));render();renderTrustV3();syncFeed();',
+       'db.events=mergeCommunityDaysV52(mergeVerifiedV51(db.events.map(safeLegacyV3)));render();renderTrustV3();syncFeed();',
+       'opstart-evenementen');
+  once('if(types.length>9)return false;',
+       "if(types.length>9&&!/community day/i.test(e.name))return false;",
+       'Community Day-filter');
+  base=base.replace(/V5\.1/g,'V5.2');
+  const code=base.match(/<script>([\s\S]*?)<\/script>/i)?.[1];
+  if(!code)throw Error('De planner bevat geen herkenbare JavaScript.');
+  new Function(code);
+  for(const name of ['function buildPlanV31(','function speciesCoverageV43(','function communityDaysV52(','function mergeCommunityDaysV52('])
+    if(!base.includes(name))throw Error('Ontbrekende functie: '+name);
+  if(!base.includes('v52_community_day_')||
+     !base.includes("2026-12-12")||!base.includes("2026-12-13"))
+    throw Error('Community Day-correctie niet volledig.');
+  return base;
+}
+async function build(){
+  $('build').disabled=true;$('download').replaceChildren();
+  $('status').textContent='Planner V5.1 wordt opgehaald van GitHub…';
+  try{
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),25000);
+    let response;
+    try{response=await fetch(BASE+'?v52='+Date.now(),{cache:'no-store',signal:controller.signal});}
+    finally{clearTimeout(timeout)}
+    if(!response.ok)throw Error('GitHub reageert met HTTP '+response.status);
+    const base=await response.text();
+    $('status').textContent='Community Day-correctie invoegen en JavaScript controleren…';
+    const result=installV52(base);
+    if(objectUrl)URL.revokeObjectURL(objectUrl);
+    const blob=new Blob([result],{type:'text/html;charset=utf-8'});
+    objectUrl=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.className='download';a.href=objectUrl;a.download='Pokemon_GO_Mega_Planner_V5_2.html';
+    a.textContent='Download Mega Planner V5.2';
+    $('download').appendChild(a);
+    $('status').textContent='Gereed: '+Math.round(blob.size/1024)+' KB. Download het bestand en upload het naar je GitHub-repository. V5.1 blijft als reserve bestaan.';
+  }catch(err){
+    $('status').textContent='Maken mislukt: '+String(err.message||err)+
+      '\nJe huidige planner blijft ongewijzigd.';
+  }finally{$('build').disabled=false}
+}
+$('build').addEventListener('click',build);
+</script>
+</body></html>
