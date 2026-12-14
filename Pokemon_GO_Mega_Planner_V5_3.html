@@ -352,6 +352,7 @@ const fallbackTypesV3={
 };
 function normalizeSpeciesV3(name){
  let n=String(name||'').toLowerCase().normalize('NFKD').replace(/[‘’']/g,'').replace(/♀/g,'-f').replace(/♂/g,'-m');
+ n=n.replace(/^(?:winter attire|holiday attire|holiday|new years hat|party top hat|ribbon)\s+/,'');
  n=n.replace(/&amp;/g,'&').replace(/^((shadow|purified|gigantamax|dynamax|eternamax|mega)\s+)+/g,'');
  n=n.replace(/\s+wearing\s+.*$/g,'').replace(/\s*\([^)]*\)\s*$/g,'').trim();
  n=n.replace(/[.]/g,'').replace(/\s+/g,'-');
@@ -561,6 +562,14 @@ function mergeCommunityDaysV52(items){
 }
 
 const extra53={'armored-mewtwo':'Psychic',minior:'Rock/Flying',charmander:'Fire',starly:'Normal/Flying',grookey:'Grass',absol:'Dark',gible:'Dragon/Ground',delibird:'Ice/Flying',cryogonal:'Ice',vanillite:'Ice',tangela:'Grass','paldean-wooper':'Poison/Ground',bergmite:'Ice',plusle:'Electric',minun:'Electric',pikachu:'Electric',venusaur:'Grass/Poison',charizard:'Fire/Flying',blastoise:'Water',skarmory:'Steel/Flying',glalie:'Ice',falinks:'Fighting',lugia:'Psychic/Flying','ho-oh':'Fire/Flying',dialga:'Steel/Dragon',tornadus:'Flying',landorus:'Ground/Flying',thundurus:'Electric/Flying',jigglypuff:'Normal/Fairy',hoothoot:'Normal/Flying',wooloo:'Normal',dedenne:'Electric/Fairy',rolycoly:'Rock',sudowoodo:'Rock',tangrowth:'Grass',charjabug:'Bug/Electric',clodsire:'Poison/Ground',bagon:'Dragon',litten:'Fire',frigibax:'Dragon/Ice',raichu:'Electric',garchomp:'Dragon/Ground',rillaboom:'Grass',abra:'Psychic',aipom:'Normal',popplio:'Water'};
+function distinct53(names){
+ const seen=new Set();
+ return names.filter(n=>{
+  const key=String(n).trim().toLowerCase().replace(/[‘’']/g,'').replace(/^(?:winter attire|holiday attire|holiday|new years hat|party top hat|ribbon)\s+/,'').replace(/^minior \(meteor form\)$/,'minior');
+  if(!key||seen.has(key))return false;
+  seen.add(key);return true;
+ });
+}
 function mergeVerifiedV51(items){
  const originals=items.filter(e=>e.checked53&&e.sourceData53).map(e=>e.sourceData53);const data=mergeCommunityDaysV52(mergeOlder(items.filter(e=>!e.checked53)));
  function add(id,name,start,end,url,wild,raid,bonus,other={}){
@@ -568,10 +577,10 @@ function mergeVerifiedV51(items){
   const supplied=originals.find(o=>o.start.slice(0,10)===start.slice(0,10)&&!/^clone|^peak/.test(id)&&o.schemaVersion===3);
   if(supplied){
    other.sourceData53=supplied;
-   wild=uniqueV3([...wild,...(supplied.wildNames||[])]);
-   raid=uniqueV3([...raid,...(supplied.raidNames||[])]);
-   other.researchNames=uniqueV3([...(other.researchNames||[]),...(supplied.researchNames||[])]);
-   other.eggNames=uniqueV3([...(other.eggNames||[]),...(supplied.eggNames||[])]);
+   wild=distinct53([...wild,...(supplied.wildNames||[])]);
+   raid=distinct53([...raid,...(supplied.raidNames||[])]);
+   other.researchNames=distinct53([...(other.researchNames||[]),...(supplied.researchNames||[])]);
+   other.eggNames=distinct53([...(other.eggNames||[]),...(supplied.eggNames||[])]);
   }
   const wildTypes=namedTypesV3(wild).types;
   data.push({id:'s53_'+id,checked53:true,schemaVersion:3,category:'event',name,start,end,source:'https://pokemongo.com/news/'+url,wildNames:wild,wildTypes,types:wildTypes,raidNames:raid,raidTypes:namedTypesV3(raid).types,confidence:wild.length?'partial':'unknown',catch:!!wild.length,bonus,...other});
