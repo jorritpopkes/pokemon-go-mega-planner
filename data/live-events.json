@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:02:10+00:00",
+  "updated": "2026-12-14T22:53:45+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -127,24 +127,6 @@
       "bonus": "Increased Stardust for catching Minior; Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day",
       "category": "event",
       "source": "https://leekduck.com/events/minior-showers-geminids-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_dc362d5778ffba",
-      "name": "December Community Day 2026",
-      "start": "2026-12-12T14:00",
-      "end": "2026-12-13T17:00",
-      "types": [
-        "Grass",
-        "Dark",
-        "Steel",
-        "Fire",
-        "Water"
-      ],
-      "bonus": "1-hour Lures*; 1/2 Hatch Distance when Eggs are placed into Incubators during the event period; 2x Catch Candy",
-      "category": "event",
-      "source": "https://leekduck.com/events/december-communityday2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
