@@ -562,11 +562,12 @@ function mergeCommunityDaysV52(items){
 
 const extra53={'armored-mewtwo':'Psychic',minior:'Rock/Flying',charmander:'Fire',starly:'Normal/Flying',grookey:'Grass',absol:'Dark',gible:'Dragon/Ground',delibird:'Ice/Flying',cryogonal:'Ice',vanillite:'Ice',tangela:'Grass','paldean-wooper':'Poison/Ground',bergmite:'Ice',plusle:'Electric',minun:'Electric',pikachu:'Electric',venusaur:'Grass/Poison',charizard:'Fire/Flying',blastoise:'Water',skarmory:'Steel/Flying',glalie:'Ice',falinks:'Fighting',lugia:'Psychic/Flying','ho-oh':'Fire/Flying',dialga:'Steel/Dragon',tornadus:'Flying',landorus:'Ground/Flying',thundurus:'Electric/Flying',jigglypuff:'Normal/Fairy',hoothoot:'Normal/Flying',wooloo:'Normal',dedenne:'Electric/Fairy',rolycoly:'Rock',sudowoodo:'Rock',tangrowth:'Grass',charjabug:'Bug/Electric',clodsire:'Poison/Ground',bagon:'Dragon',litten:'Fire',frigibax:'Dragon/Ice',raichu:'Electric',garchomp:'Dragon/Ground',rillaboom:'Grass',abra:'Psychic',aipom:'Normal',popplio:'Water'};
 function mergeVerifiedV51(items){
- const originals=[];const data=mergeCommunityDaysV52(mergeOlder(items.filter(e=>!e.checked53)));
+ const originals=items.filter(e=>e.checked53&&e.sourceData53).map(e=>e.sourceData53);const data=mergeCommunityDaysV52(mergeOlder(items.filter(e=>!e.checked53)));
  function add(id,name,start,end,url,wild,raid,bonus,other={}){
   if(dt(end)<dayStart(new Date()))return;
   const supplied=originals.find(o=>o.start.slice(0,10)===start.slice(0,10)&&!/^clone|^peak/.test(id)&&o.schemaVersion===3);
   if(supplied){
+   other.sourceData53=supplied;
    wild=uniqueV3([...wild,...(supplied.wildNames||[])]);
    raid=uniqueV3([...raid,...(supplied.raidNames||[])]);
    other.researchNames=uniqueV3([...(other.researchNames||[]),...(supplied.researchNames||[])]);
@@ -577,7 +578,7 @@ function mergeVerifiedV51(items){
  }
  for(let i=data.length-1;i>=0;i--){
   const e=data[i];if(e.manual||String(e.id).startsWith('customevent_'))continue;
-  if(/^2026-12-/.test(e.start)&&/champions celebration(?!.*raid)|minior showers.*geminids|clone special raid day|winter holiday|chingling hatch day|new year.s 2027/i.test(e.name)&&!isBackground(e))originals.push(...data.splice(i,1));
+  if(/^2026-12-/.test(e.start)&&/champions celebration(?!.*raid)|minior showers.*geminids|clone special raid day|winter holiday|chingling hatch day|new year.s 2027/i.test(e.name)&&!isBackground(e))originals.unshift(...data.splice(i,1));
  }
  add('champ','Pokémon Champions Celebration','2026-12-08T10:00','2026-12-14T20:00','pokemon-champions-celebration-event-2026',['Charmander','Starly','Grookey','Absol','Gible'],['Bagon','Litten','Frigibax','Raichu','Garchomp','Rillaboom'],'2× vang-Candy vanaf GO Pass-rang 10. Absol en Gible zijn zeldzamer.');
  const meteor='minior-meteor-showers-2026';
@@ -603,15 +604,17 @@ function compare53(names,t){
   return {m,count,state:stateAt(m,t).kind};
  }).filter(x=>x.count);
  function pick(label,score,eligible){
-  let list=rows.filter(eligible).sort((a,b)=>score(b)-score(a)||Number(['active','free'].includes(b.state))-Number(['active','free'].includes(a.state)));
+  const availability=x=>['active','free'].includes(x.state)?2:x.state==='unknown'?1:0;
+  let list=rows.filter(eligible).sort((a,b)=>availability(b)-availability(a)||score(b)-score(a)||Number(b.state==='active')-Number(a.state==='active'));
+  if(list[0]?.state==='waiting')return '<p><b>'+label+':</b> alle passende opties op cooldown</p>';
   let x=list[0];return '<p><b>'+label+':</b> '+(x?esc(x.m.name)+' · L'+Number(x.m.level)+' · '+x.count+'/'+targets.length+' · '+({active:'actief',free:'gratis volgens registratie',waiting:'cooldown'}[x.state]||'controleer status'):'geen passende optie')+'</p>';
  }
- return pick('Candy XL',x=>xl(x.m)*x.count,x=>+x.m.level>=2)+pick('Dekking',x=>x.count,()=>true)+pick('Levelen',x=>x.count,x=>+x.m.level<3&&!alreadyLeveledOnV32(x.m,t)&&x.state!=='active')+
+ return pick('Candy XL',x=>xl(x.m)*x.count,x=>+x.m.level>=2)+pick('Dekking',x=>x.count,()=>true)+pick('Levelen',x=>x.count*10-Number(x.m.level),x=>+x.m.level<3&&!alreadyLeveledOnV32(x.m,t)&&x.state!=='active')+
  (targets.length<names.length?'<p>Onbekende soorten niet meegerekend.</p>':'');
 }
 function panel53(d){
  const list=calendar53(d);if(!list.length)return '';
- let html='<div class="card soft" style="margin-top:14px;overflow-wrap:anywhere"><h3>Evenementen · '+esc(fmtDay(d))+'</h3><p class="tinytext muted">Vergelijk per vangdoel. Soorten wegen even zwaar. XL vergelijkt bonus × dekking. Status op basis van je registraties, zonder geplande wissels. Alleen de wilde vangsten tellen mee voor de automatische rotatie.</p>';
+ let html='<div class="card soft" style="margin-top:14px;overflow-wrap:anywhere"><h3>Evenementen · '+esc(fmtDay(d))+'</h3><p class="tinytext muted">Actieve of gratis Mega’s eerst. Soorten wegen even zwaar. XL vergelijkt bonus × dekking. Status op basis van je registraties, zonder geplande wissels. Alleen de wilde vangsten tellen mee voor de automatische rotatie.</p>';
  for(let e of list){
   const a=dt(e.start),b=dt(e.end),t=new Date(Math.max(+a,+dayStart(d),Date.now()));
   let raids=e.raidNames||[];
@@ -657,8 +660,8 @@ async function syncFeed(){
     });
     if(oldListed.length>=5&&lost.length>=3&&lost.length>=oldListed.length*0.2)
       throw Error('Livebron verloor plotseling wilde-spawnlijsten. Oude gegevens behouden');
-    const same=JSON.stringify(previous.map(e=>[e.id,e.wildNames,e.wildTypes,e.raidNames,e.researchNames,e.maxNames,e.confidence]))===
-      JSON.stringify(upcoming.map(e=>[e.id,e.wildNames,e.wildTypes,e.raidNames,e.researchNames,e.maxNames,e.confidence]));
+    const same=JSON.stringify(previous.map(e=>[e.id,e.start,e.end,e.bonus,e.wildNames,e.wildTypes,e.raidNames,e.researchNames,e.maxNames,e.confidence]))===
+      JSON.stringify(upcoming.map(e=>[e.id,e.start,e.end,e.bonus,e.wildNames,e.wildTypes,e.raidNames,e.researchNames,e.maxNames,e.confidence]));
     const personal=db.events.filter(e=>e.manual||String(e.id||'').startsWith('customevent_'));
     db.events=[...personal,...upcoming];
     feedMode='live';feedState='ok';feedChecked=checked;feedUpdated=checked;
@@ -672,7 +675,7 @@ async function syncFeed(){
     const backup=data.events.map(safeLegacyV3).filter(e=>e.id&&dt(e.start)&&dt(e.end));
     if(!backup.length)throw Error('GitHub-reserve heeft geen herkenbare evenementen');
     const personal=db.events.filter(e=>e.manual||String(e.id||'').startsWith('customevent_'));
-    const saved=db.events.filter(e=>!e.v51Supplement&&!e.v52Supplement&&!e.checked53&&dt(e.end)>=dayStart(new Date())&&e.schemaVersion===3&&!e.manual&&!String(e.id||'').startsWith('customevent_'));
+    const saved=db.events.map(e=>e.sourceData53||e).filter(e=>!e.v51Supplement&&!e.v52Supplement&&(!e.checked53||e.sourceData53)&&dt(e.end)>=dayStart(new Date())&&e.schemaVersion===3&&!e.manual&&!String(e.id||'').startsWith('customevent_'));
     db.events=mergeVerifiedV51([...personal,...saved,...backup.filter(b=>!saved.some(s=>s.name===b.name&&s.start.slice(0,10)===b.start.slice(0,10)))]);
     feedMode=saved.length?'cache':'backup';feedState='warning';feedChecked=checked;feedUpdated=dt(data.updated);
     feedMessage=saved.length?'Vorige eventgegevens bewaard; livebron kon niet bevestigd worden.':'Alleen GitHub-reserve beschikbaar; wilde spawns niet bevestigd.';
