@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:53:45+00:00",
+  "updated": "2026-12-16T01:20:59+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -66,20 +66,6 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
-      "id": "live_a7504d1dd68967",
-      "name": "Pokémon Champions Celebration Event 2026",
-      "start": "2026-12-08T10:00",
-      "end": "2026-12-14T20:00",
-      "types": [
-        "Grass"
-      ],
-      "bonus": "2× Candy for catching Pokémon*; 3,000 additional XP from completing Raid Battles; 7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
-      "category": "event",
-      "source": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
       "id": "live_bc1d6949b9b857",
       "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
       "start": "2026-12-08T22:00",
@@ -131,24 +117,12 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
-      "id": "live_3f2d33b31179e9",
-      "name": "Dynamax Eevee during Max Monday",
-      "start": "2026-12-14T06:00",
-      "end": "2026-12-14T21:00",
-      "types": [],
-      "bonus": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026.",
-      "category": "event",
-      "source": "https://leekduck.com/events/max-mondays-2026-12-14/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
       "id": "live_17059127e9a044",
       "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
       "start": "2026-12-15T10:00",
       "end": "2026-12-21T20:00",
       "types": [],
-      "bonus": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!",
+      "bonus": "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts; Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better; Explore (Hatch) — 1/2 Egg Hatch Distance",
       "category": "event",
       "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
       "catch": false,
@@ -413,15 +387,39 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_0ea91dbb3f7da8",
-      "name": "January Community Day Classic",
+      "id": "live_23a3d2614f3df2",
+      "name": "Treecko Community Day Classic",
       "start": "2027-01-02T14:00",
       "end": "2027-01-02T17:00",
       "types": [],
-      "bonus": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+      "bonus": "1-hour Lures**; 3-hour Incense*; 3x Catch XP",
       "category": "event",
       "source": "https://leekduck.com/events/january-communitydayclassic2027/",
       "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_6caaa35340e512",
+      "name": "Dynamax Roggenrola during Max Monday",
+      "start": "2027-01-04T06:00",
+      "end": "2027-01-04T21:00",
+      "types": [],
+      "bonus": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_ae4e284b5cf35b",
+      "name": "Winter Marathon: Warming Up",
+      "start": "2027-01-05T10:00",
+      "end": "2027-01-11T20:00",
+      "types": [],
+      "bonus": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
+      "category": "event",
+      "source": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -437,6 +435,57 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_dbbe94df2f54c3",
+      "name": "Mega Latios in Mega Raids",
+      "start": "2027-01-06T06:00",
+      "end": "2027-01-12T22:00",
+      "types": [],
+      "bonus": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_cb947ab2dc746f",
+      "name": "Shadow Palkia in Shadow Raids",
+      "start": "2027-01-06T06:00",
+      "end": "2027-02-02T22:00",
+      "types": [
+        "Water",
+        "Dragon"
+      ],
+      "bonus": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
+    },
+    {
+      "id": "live_fdf0d79813e19b",
+      "name": "Mega Latios Raid Hour",
+      "start": "2027-01-06T18:00",
+      "end": "2027-01-06T19:00",
+      "types": [],
+      "bonus": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20270106/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_9a883f4599d33f",
+      "name": "Machop Spotlight Hour",
+      "start": "2027-01-07T18:00",
+      "end": "2027-01-07T19:00",
+      "types": [],
+      "bonus": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_a2797c71af92ca",
       "name": "Super Mega Raid Day",
       "start": "2027-01-09T14:00",
@@ -446,6 +495,18 @@
       "category": "raid",
       "source": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
       "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_6818dc59e30501",
+      "name": "Dynamax Slowpoke during Max Monday",
+      "start": "2027-01-11T06:00",
+      "end": "2027-01-11T21:00",
+      "types": [],
+      "bonus": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-11/",
+      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -473,6 +534,42 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_378ee531ef329d",
+      "name": "Mega Latias in Mega Raids",
+      "start": "2027-01-13T06:00",
+      "end": "2027-01-19T22:00",
+      "types": [],
+      "bonus": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_95cf47a27b0758",
+      "name": "Mega Latias Raid Hour",
+      "start": "2027-01-13T18:00",
+      "end": "2027-01-13T19:00",
+      "types": [],
+      "bonus": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20270113/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_f13b824c4fcb29",
+      "name": "Shroomish Spotlight Hour",
+      "start": "2027-01-14T18:00",
+      "end": "2027-01-14T19:00",
+      "types": [],
+      "bonus": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_b21f5cfddcc283",
       "name": "January Community Day",
       "start": "2027-01-16T14:00",
@@ -482,6 +579,30 @@
       "category": "event",
       "source": "https://leekduck.com/events/january-communityday2027/",
       "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_b1244baf48befb",
+      "name": "Dynamax Mareanie during Max Monday",
+      "start": "2027-01-18T06:00",
+      "end": "2027-01-18T21:00",
+      "types": [],
+      "bonus": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-18/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_99e434f073cef3",
+      "name": "Gone Fishing",
+      "start": "2027-01-19T10:00",
+      "end": "2027-01-25T20:00",
+      "types": [],
+      "bonus": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+      "category": "event",
+      "source": "https://leekduck.com/events/gone-fishing-2027/",
+      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -497,6 +618,54 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_b69fc264cb751e",
+      "name": "Mega Mawile in Mega Raids",
+      "start": "2027-01-20T06:00",
+      "end": "2027-01-26T22:00",
+      "types": [],
+      "bonus": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_1f88b9ac0811a4",
+      "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+      "start": "2027-01-20T06:00",
+      "end": "2027-01-26T22:00",
+      "types": [],
+      "bonus": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_8a5ec488edfb4a",
+      "name": "Raikou, Entei, and Suicune Raid Hour",
+      "start": "2027-01-20T18:00",
+      "end": "2027-01-20T19:00",
+      "types": [],
+      "bonus": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20270120/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_c11197120ba744",
+      "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+      "start": "2027-01-21T18:00",
+      "end": "2027-01-21T19:00",
+      "types": [],
+      "bonus": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_57b0d1514a81cc",
       "name": "Max Battle Day",
       "start": "2027-01-23T14:00",
@@ -505,6 +674,18 @@
       "bonus": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
       "category": "event",
       "source": "https://leekduck.com/events/max-battle-day-january-2027/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_491149a8c9f51d",
+      "name": "Dynamax Trapinch during Max Monday",
+      "start": "2027-01-25T06:00",
+      "end": "2027-01-25T21:00",
+      "types": [],
+      "bonus": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027.",
+      "category": "event",
+      "source": "https://leekduck.com/events/max-mondays-2027-01-25/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -530,6 +711,54 @@
       "category": "event",
       "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
       "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_1e36130019d633",
+      "name": "Mega Steelix in Mega Raids",
+      "start": "2027-01-27T06:00",
+      "end": "2027-02-02T22:00",
+      "types": [],
+      "bonus": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_125911829da53f",
+      "name": "Reshiram in 5-star Raid Battles",
+      "start": "2027-01-27T06:00",
+      "end": "2027-02-02T22:00",
+      "types": [],
+      "bonus": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_e6379a18a77d9e",
+      "name": "Reshiram Raid Hour",
+      "start": "2027-01-27T18:00",
+      "end": "2027-01-27T19:00",
+      "types": [],
+      "bonus": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+      "category": "raid",
+      "source": "https://leekduck.com/events/raidhour20270127/",
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_00dd267597539a",
+      "name": "Stunky Spotlight Hour",
+      "start": "2027-01-28T18:00",
+      "end": "2027-01-28T19:00",
+      "types": [],
+      "bonus": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP.",
+      "category": "event",
+      "source": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
