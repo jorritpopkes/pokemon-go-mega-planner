@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:20:59+00:00",
+  "updated": "2026-12-16T16:05:01+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -125,6 +125,18 @@
       "bonus": "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts; Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better; Explore (Hatch) — 1/2 Egg Hatch Distance",
       "category": "event",
       "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_b7113600d861d2",
+      "name": "Earn XP Every Day",
+      "start": "2026-12-15T10:00",
+      "end": "2027-01-03T10:00",
+      "types": [],
+      "bonus": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day. Pokémon GO announced a total of 540,000 XP across 20 days.",
+      "category": "event",
+      "source": "https://leekduck.com/events/earn-xp-every-day/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -287,6 +299,18 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_24e35a86788b61",
+      "name": "Holiday Gift Timed Research",
+      "start": "2026-12-25T00:00",
+      "end": "2026-12-28T20:00",
+      "types": [],
+      "bonus": "Log in to Pokémon GO on Friday, December 25, 2026, to receive the Holiday Gift Timed Research announced in the in-game news.",
+      "category": "event",
+      "source": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_4d88796c19963a",
       "name": "Chingling Hatch Day",
       "start": "2026-12-26T11:00",
@@ -416,10 +440,10 @@
       "start": "2027-01-05T10:00",
       "end": "2027-01-11T20:00",
       "types": [],
-      "bonus": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
+      "bonus": "2× XP for spinning PokéStops with the free GO Pass; 3× XP for spinning PokéStops with GO Pass Deluxe; Boosted Shiny odds for Machop and Scraggy",
       "category": "event",
       "source": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-      "catch": false,
+      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
@@ -570,12 +594,12 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_b21f5cfddcc283",
-      "name": "January Community Day",
+      "id": "live_d95be532a61aa6",
+      "name": "Charcadet Community Day",
       "start": "2027-01-16T14:00",
       "end": "2027-01-16T17:00",
       "types": [],
-      "bonus": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+      "bonus": "1-hour Lures*; 2x Catch Candy; 2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
       "category": "event",
       "source": "https://leekduck.com/events/january-communityday2027/",
       "catch": true,
