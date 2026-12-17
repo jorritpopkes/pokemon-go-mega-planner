@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:05:01+00:00",
+  "updated": "2026-12-17T11:45:49+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -64,42 +64,6 @@
       "source": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_bc1d6949b9b857",
-      "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-      "start": "2026-12-08T22:00",
-      "end": "2026-12-15T22:00",
-      "types": [],
-      "bonus": "The Great League: Mega Edition and Mountain Cup: Great League Edition will run from December 8, 2026, at 1:00 p.m. to December 15, 2026, at 1:00 p.m. PT.",
-      "category": "event",
-      "source": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_f835512f343fe1",
-      "name": "Mega Gengar in Mega Raids",
-      "start": "2026-12-09T06:00",
-      "end": "2026-12-15T22:00",
-      "types": [],
-      "bonus": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_f46fa37c5397d6",
-      "name": "Pokémon Champions Celebration 5-star Raid Battles",
-      "start": "2026-12-09T06:00",
-      "end": "2026-12-15T22:00",
-      "types": [],
-      "bonus": "As part of the Pokémon Champions Celebration Event, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will have scheduled appearances in five-star raid battles from December 9, 2026 to Dece",
-      "category": "raid",
-      "source": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
       "id": "live_5e1d1a147c2634",
