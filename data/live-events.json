@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:45:49+00:00",
+  "updated": "2026-12-18T11:26:56+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -11,18 +11,6 @@
       "bonus": "Celebrate the adidas × Pokémon collection with Timed Research at participating adidas and retail stores worldwide!",
       "category": "event",
       "source": "https://leekduck.com/events/pokemon-x-adidas-2026/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_f99f79d885038b",
-      "name": "Pokémon GO and Duolingo Timed Research",
-      "start": "2026-11-17T10:00",
-      "end": "2026-12-31T23:59",
-      "types": [],
-      "bonus": "Pokémon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokémon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu",
-      "category": "event",
-      "source": "https://leekduck.com/events/duolingo-timed-research-2026/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -62,21 +50,6 @@
       "bonus": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027.",
       "category": "raid",
       "source": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_5e1d1a147c2634",
-      "name": "Minior Showers: Geminids 2026",
-      "start": "2026-12-11T17:00",
-      "end": "2026-12-16T23:59",
-      "types": [
-        "Rock",
-        "Flying"
-      ],
-      "bonus": "Increased Stardust for catching Minior; Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day",
-      "category": "event",
-      "source": "https://leekduck.com/events/minior-showers-geminids-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
@@ -137,18 +110,6 @@
       "bonus": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
       "category": "raid",
       "source": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_377f7230720623",
-      "name": "Ho-Oh Raid Hour",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T19:00",
-      "types": [],
-      "bonus": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/raidhour20261216/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -474,14 +435,14 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_a2797c71af92ca",
-      "name": "Super Mega Raid Day",
+      "id": "live_4b3839641e228b",
+      "name": "Froslass Super Mega Raid Day",
       "start": "2027-01-09T14:00",
       "end": "2027-01-09T17:00",
       "types": [],
-      "bonus": "The Super Mega Raid Day event will take place on January 9, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+      "bonus": "An additional 5,000 Stardust from Super Mega Raids; An additional 5,000 XP from Super Mega Raids; Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
       "category": "raid",
-      "source": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
+      "source": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -567,6 +528,18 @@
       "category": "event",
       "source": "https://leekduck.com/events/january-communityday2027/",
       "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
+      "id": "live_2338f9471a3902",
+      "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+      "start": "2027-01-17T14:00",
+      "end": "2027-01-17T17:00",
+      "types": [],
+      "bonus": "1/4 the usual walking distance to earn Max Particles; 2× Max Particles from exploring; 8× Max Particles from Power Spots",
+      "category": "event",
+      "source": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
