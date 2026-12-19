@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:26:56+00:00",
+  "updated": "2026-12-19T10:51:42+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -110,18 +110,6 @@
       "bonus": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
       "category": "raid",
       "source": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_3f20fdb5f895d0",
-      "name": "Bergmite Spotlight Hour",
-      "start": "2026-12-17T18:00",
-      "end": "2026-12-17T19:00",
-      "types": [],
-      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
-      "category": "event",
-      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
@@ -360,6 +348,18 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
+      "id": "live_4ed19e2a0eedb7",
+      "name": "GO Pass: January",
+      "start": "2027-01-05T10:00",
+      "end": "2027-02-02T10:00",
+      "types": [],
+      "bonus": "2× Daily Adventure Incense duration; 2× Friendship bonus damage in raids; Hold 10 more Gifts in your Item Bag",
+      "category": "event",
+      "source": "https://leekduck.com/events/go-pass-january-2027/",
+      "catch": false,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+    },
+    {
       "id": "live_ae4e284b5cf35b",
       "name": "Winter Marathon: Warming Up",
       "start": "2027-01-05T10:00",
@@ -559,12 +559,15 @@
       "name": "Gone Fishing",
       "start": "2027-01-19T10:00",
       "end": "2027-01-25T20:00",
-      "types": [],
-      "bonus": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "bonus": "2× XP for Nice Throws or better; GO Pass Deluxe: 2× XP for winning Raid Battles; Rainy Lure Modules activated during the event will last twice as long",
       "category": "event",
       "source": "https://leekduck.com/events/gone-fishing-2027/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
+      "catch": true,
+      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
       "id": "live_5e224821bbb1da",
