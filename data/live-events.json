@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:55:05+00:00",
+  "updated": "2026-12-21T13:12:02+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -110,18 +110,6 @@
       "bonus": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
       "category": "raid",
       "source": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_94c2b0eb36ab3a",
-      "name": "Clone Special Raid Day",
-      "start": "2026-12-19T00:00",
-      "end": "2026-12-19T23:59",
-      "types": [],
-      "bonus": "2× Stardust from Raid Battles; 50% more XP from Raid Battles; Increased chance to get Rare Candy XL from Raid Battles",
-      "category": "raid",
-      "source": "https://leekduck.com/events/clone-special-raid-day-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
