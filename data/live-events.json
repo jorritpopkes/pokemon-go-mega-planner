@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:12:02+00:00",
+  "updated": "2026-12-22T12:48:36+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -618,14 +618,14 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_57b0d1514a81cc",
-      "name": "Max Battle Day",
+      "id": "live_073d2acc412881",
+      "name": "Gigantamax Toxtricity Max Battle Day",
       "start": "2027-01-23T14:00",
       "end": "2027-01-23T17:00",
       "types": [],
-      "bonus": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+      "bonus": "1/4 Adventuring distance to receive Max Particles**; 2× Max Particles from exploring*; 2× XP from Max Battles",
       "category": "event",
-      "source": "https://leekduck.com/events/max-battle-day-january-2027/",
+      "source": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
       "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
