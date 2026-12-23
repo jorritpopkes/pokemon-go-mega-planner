@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:48:36+00:00",
+  "updated": "2026-12-23T12:27:24+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -54,18 +54,6 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
     },
     {
-      "id": "live_17059127e9a044",
-      "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-      "start": "2026-12-15T10:00",
-      "end": "2026-12-21T20:00",
-      "types": [],
-      "bonus": "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts; Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better; Explore (Hatch) — 1/2 Egg Hatch Distance",
-      "category": "event",
-      "source": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
       "id": "live_b7113600d861d2",
       "name": "Earn XP Every Day",
       "start": "2026-12-15T10:00",
@@ -111,18 +99,6 @@
       "category": "raid",
       "source": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
       "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_3bc0195b61944c",
-      "name": "Dynamax Alolan Sandshrew during Max Monday",
-      "start": "2026-12-21T06:00",
-      "end": "2026-12-21T21:00",
-      "types": [],
-      "bonus": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026.",
-      "category": "event",
-      "source": "https://leekduck.com/events/max-mondays-2026-12-21/",
-      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
