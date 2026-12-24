@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="nl"><head>
-<!-- Mega Planner V5.3: zelfstandige HTML, gebouwd uit V4.7 en V3.2. Dezelfde gegevenssleutels als V4.7. --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0c1626"><title>Mijn Mega Planner V5.3 • Pokémon GO</title>
+<!-- Mega Planner V5.4: zelfstandige HTML, gebouwd uit V4.7 en V3.2. Dezelfde gegevenssleutels als V4.7. --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0c1626"><title>Mijn Mega Planner V5.4 • Pokémon GO</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1321;--card:#162338;--card2:#1d2e47;--line:#30425b;--text:#f4f7fe;--muted:#aabbd0;--cyan:#70e4d0;--green:#90e6ac;--gold:#ffd486;--pink:#ffb3c5;--violet:#c8b7ff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse 85% 450px at 50% -130px,#243566 0%,#0b1321 95%);color:var(--text);font:15px/1.55 system-ui,-apple-system,Roboto,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;touch-action:manipulation}a{color:var(--cyan)}.shell{width:min(920px,100%);padding:20px 14px 90px;margin:auto}header{margin:4px 4px 20px}h1{font-size:clamp(29px,7vw,41px);letter-spacing:-1px;margin:1px 0 4px;line-height:1.14}h2{font-size:20px;line-height:1.25;margin:0}h3{font-size:16px;margin:0}p{margin:6px 0}.kicker{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.muted{color:var(--muted)}small,.tinytext{font-size:12px}.sub{margin:6px 0 0;color:var(--muted)}.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;background:#121d31;border:1px solid var(--line);border-radius:17px;padding:5px;position:sticky;top:4px;z-index:15;margin-bottom:20px;box-shadow:0 10px 28px #05091488}.tabs button{background:transparent;border:0;color:var(--muted);padding:11px 3px;font-weight:750;border-radius:12px;font-size:12px}.tabs button.active{background:#304063;color:#fff}.pane{display:none}.pane.active{display:block}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;margin-bottom:12px}.card.soft{background:var(--card2)}.notice{border:1px solid #427e76;background:#183c46;border-radius:14px;padding:11px 14px;margin-bottom:14px;font-size:13px}.notice.warn{border-color:#8c7042;background:#382c29}.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 10px}.pill{display:inline-block;padding:4px 9px;border-radius:100px;font-weight:700;font-size:11px;letter-spacing:.2px;background:#34435b;color:#e6edfb;white-space:nowrap}.pill.good{background:#214938;color:#a6f7c7}.pill.hold{background:#51402a;color:#ffe3a6}.pill.check{background:#3b354d;color:#d3c6fa}.pill.bad{background:#552f38;color:#ffc0c7}.row{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.grow{flex:1;min-width:0}.top{align-items:flex-start}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{padding:13px;border-radius:14px;background:#1c2c45}.metric strong{display:block;font-size:24px;line-height:1.3}.metric small{color:var(--muted)}.mainAction{border-color:#3d8c81;background:linear-gradient(145deg,#193e45,#1a2b44)}.actionTitle{font-size:21px;font-weight:800;line-height:1.3}.actionExplanation{color:#d4e2ec;margin:10px 0}.items{display:grid;gap:9px}.mini{padding:12px 14px;background:#1a2940;border:1px solid #31445a;border-radius:13px}.mini h3{margin:0 0 4px}.mini p{font-size:13px;margin:3px 0;color:var(--muted)}.btn{border:1px solid #465878;border-radius:12px;background:#2b3e59;color:white;padding:10px 13px;font-weight:760;min-height:42px}.btn.primary{background:#7658ca;border-color:#9579ee}.btn.cyan{background:#1c716e;border-color:#359f93}.btn.ghost{background:transparent}.btn.small{font-size:12px;padding:7px 10px;min-height:35px}.btn:disabled{opacity:.45;cursor:default}.controls{display:flex;gap:8px;flex-wrap:wrap}.control{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:700}.control select,.control input,.control textarea{border:1px solid var(--line);border-radius:11px;background:#111e31;color:white;padding:11px;width:100%;min-width:0}.control textarea{min-height:85px}.control select{min-height:43px}.controlBar{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin:6px 0 16px}.switch{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted)}input[type=checkbox]{accent-color:#a2edda;width:17px;height:17px}.schedule{display:grid;gap:8px}.scheduleEntry{display:grid;grid-template-columns:64px 1fr;gap:11px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px}.dateBadge{text-align:center;background:#23344e;border-radius:11px;padding:8px 4px;font-size:13px;line-height:1.3}.dateBadge strong{display:block;font-size:22px}.headEvents{color:var(--muted);font-size:12px;margin:4px 0}.scrollx{overflow-x:auto;display:flex;gap:7px;scrollbar-width:thin;margin:9px 0 13px}.datechip{flex:0 0 64px;min-width:64px;color:var(--text);border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 4px;text-align:center}.datechip.active{outline:2px solid var(--cyan);background:#23434e}.datechip strong{display:block;font-size:20px}.datechip small{display:block;color:var(--muted)}.eventCard{padding:12px 14px;background:#1c2b43;border:1px solid var(--line);border-radius:12px;margin-bottom:8px}.eventCard .name{font-size:15px;font-weight:780}.line{height:1px;background:var(--line);margin:12px 0}.tagRow{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.tag{background:#273a56;padding:3px 8px;border-radius:8px;font-size:12px;color:#c5d8ed}.megaGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:10px}.mega{margin:0}.mega .meta{font-size:12px;color:var(--muted)}.mega .cmds{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.split{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:start}.typeGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.typeCard{border:1px solid var(--line);border-radius:12px;padding:11px;background:var(--card)}.typeCard span{display:block;color:var(--muted);font-size:12px}.dialog{position:fixed;inset:0;background:#030816d9;display:none;align-items:end;justify-content:center;padding:10px;z-index:50}.dialog.show{display:flex}.modal{width:min(540px,100%);max-height:93dvh;overflow:auto;border-radius:18px;background:#1a2940;padding:18px;border:1px solid #506582}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.span2{grid-column:1/-1}.footer{color:var(--muted);font-size:11px;margin:30px 6px}.dot{width:8px;height:8px;border-radius:20px;background:var(--cyan);display:inline-block}.empty{color:var(--muted);padding:12px 0}.checkitem{display:grid;grid-template-columns:1fr auto;gap:7px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}.checkitem:last-child{border:0}.highlight{color:var(--cyan)}.dataNote{color:var(--muted);font-size:12px}.danger{border-color:#9b5361!important;color:#ffc7d0!important}.alert{color:#ffdb9c}
@@ -101,7 +101,7 @@
 .v46feed.v46stale{background:#473526;color:#ffe0b2;border:1px solid #88623b}
 .v46uncertain{margin:7px 0;padding:7px 9px;color:#ffe0b2;background:#413326;border-left:3px solid #e5ae68;border-radius:6px;font-size:11px;line-height:1.45}
 
-/* V5.3: Compacte weergave met toegankelijk uitklapbare aanvullende informatie. */
+/* V5.4: Compacte weergave met toegankelijk uitklapbare aanvullende informatie. */
 .v47fold{background:#17263b;border:1px solid #344b64;border-radius:12px;margin:10px 0;overflow:hidden}
 .v47fold>summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:11px 13px;font-weight:700;font-size:13px;line-height:1.45;list-style:none;color:#e9f5ff}
 .v47fold>summary::-webkit-details-marker,.v47micro>summary::-webkit-details-marker{display:none}
@@ -130,56 +130,41 @@
  .scheduleEntry{padding-top:9px;padding-bottom:9px}
  .v47planLine{line-height:1.35}
 }
+</style><style>
+.timeline54{margin:18px 0 6px}.timeline54 details,.mega details{border-top:1px solid var(--line);margin-top:6px;padding:4px 0}.timeline54 summary,.mega summary,#dayDetail summary{cursor:pointer;padding:9px 0;overflow-wrap:anywhere}.timeline54 summary small{display:block;color:var(--cyan);margin-left:17px}.timeline54 details details{margin-left:10px;font-size:14px}.next54{display:block;width:100%;text-align:left;background:#203550;border:0;border-left:3px solid var(--cyan);border-radius:8px;color:var(--text);padding:11px 14px;margin-top:12px}.scheduleEntry>div,.mega,.card{min-width:0;overflow-wrap:anywhere}.megaGrid{align-items:start}header .sub,header .kicker{display:none}.scheduleEntry .btn{min-height:40px}.tabs button{min-height:44px}#sk54{margin-bottom:12px}.timeline54 h3{margin-bottom:8px}summary:focus-visible,button:focus-visible{outline:2px solid var(--cyan)}
 </style></head><body>
 <div class="shell">
-<header><div class="kicker">Jouw Pokémon GO tools</div><h1>Mega Planner <span style="color:var(--cyan)">✦</span></h1><span class="buildTag">V5.3 · evenementen & Mega-doelen</span><p class="sub">Elke dag de juiste Mega. Zonder onnodig Mega Energy te verspillen.</p></header>
+<header><div class="kicker">Jouw Pokémon GO tools</div><h1>Mega Planner <span style="color:var(--cyan)">✦</span></h1><span class="buildTag">V5.4 · Compact</span><p class="sub">Elke dag de juiste Mega. Zonder onnodig Mega Energy te verspillen.</p></header>
 <nav class="tabs" aria-label="Navigatie"><button class="active" data-tab="today">⚡ Vandaag</button><button data-tab="plan">📅 Planning</button><button data-tab="megas">🐉 Mijn Mega's</button><button data-tab="settings">⚙️ Meer</button></nav>
 <section class="pane active" id="today">
-<div class="notice" id="feedStatus">📅 Evenementen worden gecontroleerd...</div>
-<details class="card v47fold v47trust" id="v3TrustSummary"><summary>Betrouwbaarheid evenementgegevens</summary><div class="v47foldBody"><p class="tinytext muted">We scheiden wilde spawns van raids, research, eieren en Max Battles. Alleen bekende wilde spawns leveren standaard Candy XL-adviezen op.</p><div id="v3TrustCounts" class="tinytext muted">Brongegevens laden...</div></div></details>
 <div class="card mainAction" id="todayMain"></div>
 <div class="grid2" id="todayStats"></div><div class="card" id="v36TodayNext" style="margin-top:10px"></div>
 <details class="v47fold v47todayFold" id="v47Hold"><summary><span>Bewaren voor later</span><span class="pill" id="holdCount"></span></summary><div class="items v47foldBody" id="holdList"></div></details>
 <details class="v47fold v47todayFold" id="v47Cycle"><summary><span>Gratis levelen vandaag</span><span class="pill" id="v32CycleCount">Alleen als FREE</span></summary><div class="items v47foldBody" id="cycleList"></div></details>
 <details class="v47fold v47todayFold" id="v47Unknown"><summary>Nog controleren</summary><div id="unknownList" class="items v47foldBody"></div></details>
-<div class="card" style="margin-top:19px"><b>Hoe werkt dit?</b><p class="muted" style="font-size:13px">Controleer in Pokémon GO of een Mega gratis is. Tik hier op <b>Is GRATIS</b> nadat je dat hebt gezien. Evolueer je hem echt? Tik op <b>Net geëvolueerd</b>. Dan worden de volgende planningen herberekend.</p></div>
 </section>
 <section class="pane" id="plan"><div class="sectionHead"><div><h2>📅 De komende 30 dagen</h2><p class="muted tinytext">Wat kan ik gebruiken zonder een volgend evenement te missen?</p></div></div>
-<div class="card"><div class="row between" style="margin-bottom:9px"><b>Waarop optimaliseren?</b><span class="pill" id="objectiveLabel">Candy XL</span></div><div class="controls"><button id="goalXL" class="btn small cyan">🍬 Candy XL eerst</button><button id="goalLevel" class="btn small ghost">📈 Mega Levels eerst</button></div><p class="tinytext muted">We houden rekening met jouw Mega Levels, de gratis cooldown en belangrijke evenementen. Dit zijn adviezen, geen gegarandeerde uitkomsten.</p></div>
+<div class="card"><div class="row between" style="margin-bottom:9px"><b>Waarop optimaliseren?</b><span class="pill" id="objectiveLabel">Candy XL</span></div><div class="controls"><button id="goalXL" class="btn small cyan">🍬 Candy XL eerst</button><button id="goalLevel" class="btn small ghost">📈 Mega Levels eerst</button></div></div>
 <div class="controlBar"><label class="switch"><input id="onlyImportant" type="checkbox" checked> Alleen belangrijke evenementen</label><button id="refreshFeed" class="btn small ghost">↻ Evenementen verversen</button></div>
-<p class="tinytext muted">✅ Gepubliceerde wilde spawns · 🟡 Afgeleid uit evenementtitel · ⚠️ Onvolledige informatie. Raidbossen worden nooit als wilde spawns behandeld.</p>
-<div class="notice v31notice">🧠 <b>30-dagensimulatie:</b> adviezen voeren niets automatisch uit. Je kunt meerdere verschillende gratis Megas op dezelfde dag levelen, maar per vorm telt maximaal één evolutie per dag mee. Plan een event-Mega als laatste om zijn bonus te behouden. Je kunt meerdere verschillende gratis Megas achter elkaar levelen. De planner beschermt Megas voor belangrijke evenementen; de laatste Mega blijft actief totdat zijn duur verloopt of je wisselt.</div><div id="agendaList" class="schedule"></div>
+<div id="agendaList" class="schedule"></div>
 <div class="sectionHead"><h2>🔎 Bekijk een specifieke dag</h2></div><div class="scrollx" id="dateStrip"></div><div id="dayDetail"></div>
 </section>
-<section class="pane" id="megas"><div class="row between" style="margin-bottom:12px"><div><h2>🐉 Mijn Mega's</h2><p class="muted tinytext">Teller loopt automatisch +1 per evolutiedag. Vul een resterende cooldown rechtstreeks in. Nieuwe Mega? Tik op Net geëvolueerd na de echte activatie. Een Mega blijft 8 uur actief; de cooldown begint daarna, of eerder bij een wissel. Gebruik Mega gestopt als je een wissel niet registreert.</p></div><button id="addMega" class="btn primary small">+ Toevoegen</button></div>
-<div class="controlBar"><label class="control"><span>Zoek Pokémon of type</span><input id="megaSearch" placeholder="Bijv. Rayquaza of Psychic"></label><label class="control"><span>Filter</span><select id="megaFilter"><option value="all">Alle Mega's</option><option value="free">Nu GRATIS</option><option value="unknown">Nog controleren</option><option value="hold">Te bewaren</option></select></label></div>
+<section class="pane" id="megas"><div class="row between" style="margin-bottom:12px"><div><h2>🐉 Mijn Mega's</h2></div><button id="addMega" class="btn primary small">+ Toevoegen</button></div>
+<button id="sk54" class="btn small ghost">+ Mega Skarmory</button><div class="controlBar"><label class="control"><span>Zoek Pokémon of type</span><input id="megaSearch" placeholder="Bijv. Rayquaza of Psychic"></label><label class="control"><span>Filter</span><select id="megaFilter"><option value="all">Alle Mega's</option><option value="free">Nu GRATIS</option><option value="unknown">Nog controleren</option><option value="hold">Te bewaren</option></select></label></div>
 <div class="card" id="v36NextFree"></div><div class="megaGrid" id="megaGrid"></div>
 <div class="sectionHead"><h2>🍬 Jouw type-dekking</h2></div><div id="typeCoverage" class="typeGrid"></div>
 </section>
-<section class="pane" id="settings"><div class="card"><h2>Evenementen en bron</h2><p class="muted">V5.3 haalt de publieke evenementdetails rechtstreeks op (Leek Duck-afgeleide bron), met GitHub als reserve. De types komen uit de PokéAPI-Pokédex. Wilde spawns, raids, research, eieren en Max Battles worden gescheiden. Wat niet bekend is, blijft onbekend: geen verzonnen adviezen.</p><div id="feedDetail" class="dataNote"></div><button id="forceSync" class="btn cyan">↻ Nu vernieuwen</button><p class="dataNote">We wijzigen je Pokémon GO-account nooit rechtstreeks. Je Mega-gegevens blijven lokaal op deze telefoon in Chrome.</p></div>
+<section class="pane" id="settings"><div class="card"><h2>Evenementen en bron</h2><div id="feedStatus" class="notice"></div><details id="v3TrustSummary"><summary>Broncontrole</summary><div id="v3TrustCounts"></div></details><p class="muted">V5.4 haalt de publieke evenementdetails rechtstreeks op (Leek Duck-afgeleide bron), met GitHub als reserve. De types komen uit de PokéAPI-Pokédex. Wilde spawns, raids, research, eieren en Max Battles worden gescheiden. Wat niet bekend is, blijft onbekend: geen verzonnen adviezen.</p><div id="feedDetail" class="dataNote"></div><button id="forceSync" class="btn cyan">↻ Nu vernieuwen</button><p class="dataNote">We wijzigen je Pokémon GO-account nooit rechtstreeks. Je Mega-gegevens blijven lokaal op deze telefoon in Chrome.</p></div>
 <div class="card"><h2>Back-up maken</h2><p class="muted">Maak af en toe een back-up van jouw Mega's en tijdstippen, bijvoorbeeld voordat je van browser wisselt.</p><div class="controls"><button id="exportBackup" class="btn">⬇ Download back-up</button><button id="importBackup" class="btn ghost">⬆ Back-up terugzetten</button><input type="file" id="importFile" accept="application/json,.json" hidden></div></div>
 <div class="card"><h2>Zelf een evenement toevoegen</h2><p class="muted">Handig als een evenement ontbreekt of je zelf iets wilt plannen.</p><button id="addEvent" class="btn">+ Eigen evenement</button><div id="customEvents" class="items" style="margin-top:12px"></div></div>
 <div class="card"><h2>Wanneer begint de Mega-cooldown?</h2><p class="muted">Een Mega Evolution duurt maximaal 8 uur. Pas wanneer die eindigt, gaat de rustperiode van 7, 5, 3 of 1 dag lopen. Registreer je een andere Mega Evolution, dan eindigt de vorige automatisch. Een eerdere handmatige stop kun je bij de actieve Mega aangeven met <b>Mega gestopt</b>. Controleer de echte tijd altijd in Pokémon GO.</p></div><div class="card"><h2>Over deze planning</h2><p class="muted">De planner maakt een voorzichtige vooruitplanning van belangrijke evenementen en gratis Mega-activeringen. Hij schat welke keuze het meeste oplevert op basis van type-overlap, Mega Level, eventprioriteit en de geregistreerde cooldown. Hij kan niet voorspellen hoeveel je gaat vangen, welk weer actief is of of elke evenementbonus extra Mega Candy geeft. Bij ontbrekende cooldowns toont hij <b>Controleren</b> in plaats van te doen alsof iets gratis is.</p><button id="showAllEvents" class="btn ghost small">Alle evenementen bekijken</button><div id="allEventsList" style="display:none"></div></div></section>
 <footer class="footer">Fanproject voor persoonlijk gebruik · geen officiële Pokémon GO-app · geen login vereist · de live evenementbron kan vertraagd of onvolledig zijn.</footer>
-</div><div class="dialog" id="dialog" role="dialog" aria-modal="true"><div class="modal"><div class="row between"><h2 id="modalTitle">Wijzigen</h2><button id="closeModal" class="btn small ghost">✕</button></div><div id="modalBody"></div></div></div>
+</div><div class="dialog" aria-labelledby="modalTitle" id="dialog" role="dialog" aria-modal="true"><div class="modal"><div class="row between"><h2 id="modalTitle">Wijzigen</h2><button aria-label="Sluiten" id="closeModal" class="btn small ghost">✕</button></div><div id="modalBody"></div></div></div>
 <script>
 (()=>{'use strict';
 const KEY='pogo-mega-planner-v1';
 const TYPES=['Normal','Fire','Water','Electric','Grass','Ice','Fighting','Poison','Ground','Flying','Psychic','Bug','Rock','Ghost','Dragon','Dark','Steel','Fairy'];
-const baseMegas=[
-{id:'my',name:'Mega Mewtwo Y',types:['Psychic'],level:4,energy:4400,uses:30,last:'',owned:true,note:'Super Max confirmed; estimate 4,400 Y Energy after upgrade. Separate X/Y progression.'},
-{id:'mx',name:'Mega Mewtwo X',types:['Psychic','Fighting'],level:1,energy:3600,uses:null,last:'',owned:true,note:'CP 4016; separate X Mega progress. Save X Energy toward 5,000.'},
-{id:'ray',name:'Mega Rayquaza',types:['Dragon','Flying','Psychic'],level:0,energy:null,uses:0,last:'',owned:false,note:'Shiny Rayquaza chosen; first Mega NOT performed as of Nov 16. Dragon Ascent + 400 Mega Energy required. Two Meteorites reported.'},
-{id:'groudon',name:'Primal Groudon',types:['Fire','Grass','Ground'],level:1,energy:0,uses:null,last:'',owned:true,note:'No energy left. Reserve next FREE activation for Nov 19 starters, if ready.'},
-{id:'kyogre',name:'Primal Kyogre',types:['Water','Electric','Bug'],level:1,energy:40,uses:null,last:'',owned:true,note:'Save 40 energy; FREE only.'},
-{id:'diancie',name:'Mega Diancie',types:['Rock','Fairy'],level:1,energy:44,uses:null,last:'',owned:true,note:'Save 44 energy; FREE only.'},
-{id:'lucario',name:'Mega Lucario',types:['Fighting','Steel'],level:1,energy:null,uses:null,last:'',owned:true,note:'Reserve free activation for Nov 21 Pawniard Community Day.'},
-{id:'gengar',name:'Mega Gengar',types:['Ghost','Poison'],level:1,energy:null,uses:null,last:'',owned:true,note:'Useful Nov 26–30 for Ghost spawns.'},
-{id:'gardevoir',name:'Mega Gardevoir',types:['Psychic','Fairy'],level:3,energy:null,uses:30,last:'',owned:true,note:'High-level Fairy and Psychic coverage.'},
-{id:'beedrill',name:'Mega Beedrill',types:['Bug','Poison'],level:1,energy:null,uses:null,last:'',owned:true,note:'Lower priority; cycle for free.'},
-{id:'raichu',name:'Mega Raichu (verify form)',types:['Electric'],level:1,energy:null,uses:null,last:'',owned:true,note:'Please check which Raichu Mega form and update type(s) in the editor.'},
-{id:'metagross',name:'Mega Metagross · target',types:['Steel','Psychic'],level:0,energy:0,uses:0,last:'',owned:false,note:'Not yet unlocked. Mega raids Nov 25–Dec 1. Your five Metagross know Meteor Mash.'}
-];
+const baseMegas=[];
 const src={dyn:'https://pokemongo.com/en/news/dynamax-trails-eternamax-eternatus-2026',paw:'https://pokemongo.com/news/communityday-november-2026-pawniard',tw:'https://pokemongo.com/news/twilight-wishes-2026',clef:'https://pokemongo.com/en/news/clefable-super-mega-raid-day-2026',future:'https://pokemongo.com/news/save-the-date-s25',raids:'https://pokemongohub.net/post/event/pokemon-go-november-2026-events/',noibat:'https://leekduck.com/events/pokemonspotlighthour2026-11-26/'};
 const baseEvents=[
 {id:'minior',name:'Minior Showers',start:'2026-11-16T00:00',end:'2026-11-19T23:59',types:['Rock','Flying'],bonus:'Minior spawns; no extra Candy multiplier verified.',category:'event',source:src.raids,catch:true,notes:'Rayquaza boosts Flying and Diancie boosts Rock. Prefer an already-active Mega, without wasting rare energy.'},
@@ -286,10 +271,10 @@ for(let e of options.slice(0,12)){let rec=bestFor(e,dt(e.start)||d);let typ=type
 let known=db.megas.filter(activeMega),ready=known.filter(m=>stateAt(m,new Date(d.getFullYear(),d.getMonth(),d.getDate(),12,0)).kind==='free'),reserved=ready.filter(m=>opportunity(m,d).kind==='hold'),cycles=ready.filter(m=>opportunity(m,d).kind==='cycle'),unknown=known.filter(m=>stateAt(m,d).kind==='unknown');
 html+=`<div class="card"><h3>🔁 Vrije Mega-rotatie voor deze dag</h3>${cycles.length?`<p class="tinytext">${esc(cycles.map(m=>m.name).join(' · '))}</p>`:'<p class="muted tinytext">Nog geen Mega met bevestigde gratis cooldown gepland.</p>'}${reserved.length?`<div class="line"></div><h3>🟡 Liever bewaren</h3><p class="tinytext">${esc(reserved.map(m=>m.name).join(' · '))}</p>`:''}${unknown.length?`<p class="muted tinytext">${unknown.length} Mega-cooldowns ontbreken; vul ze in voor een completer advies.</p>`:''}<p class="tinytext muted">Voorlopige planning: event-spawns kunnen wijzigen, spawnfrequenties ontbreken en Mega-cooldowns veranderen na gebruik.</p></div>`;
 $('dayDetail').innerHTML=html;}
-function renderMegas(){let n=new Date(),search=$('megaSearch').value.toLowerCase(),fil=$('megaFilter').value;let ms=db.megas.filter(m=>(m.name+' '+(m.types||[]).join(' ')).toLowerCase().includes(search));if(fil!=='all')ms=ms.filter(m=>{let k=stateAt(m,n).kind;return fil==='free'?k==='free':fil==='unknown'?k==='unknown':fil==='hold'?opportunity(m,dayStart(n)).kind==='hold':true});$('megaGrid').innerHTML=ms.map(m=>{let s=stateAt(m,n),o=opportunity(m,dayStart(n)),hold=o.kind==='hold',status=s.kind==='active'?'ACTIEF':hold?'BEWAREN':s.kind==='free'?'GRATIS':s.kind==='unknown'?'CONTROLEREN':s.kind==='waiting'?'COOLDOWN':'NIET BESCHIKBAAR';let desc=hold?'Voor '+o.event.name:s.msg;return `<div class="card mega"><div class="split"><h3>${esc(m.name)}</h3><span class="pill">L${m.level}</span></div><div class="meta">${esc((m.types||[]).join(' · '))}</div><div style="margin:9px 0"><span class="pill ${hold?'hold':cardStatus(s.kind)}">${esc(status)}</span></div><p class="tinytext muted">${esc(desc)} · Energy: ${m.energy==null?'onbekend':esc(m.energy)} ${m.level>0?'· '+coolDays(m)+' dagen CD':''}</p><div class="cmds"><button class="btn small ghost" data-edit="${esc(m.id)}">Instellen</button>${activeMega(m)&&s.kind==='unknown'?`<button class="btn small cyan" data-verify="${esc(m.id)}">Is GRATIS</button>`:''}${s.kind==='active'?`<button class="btn small ghost" data-ended="${esc(m.id)}">Mega gestopt</button>`:`<button class="btn small ${hold?'ghost':'primary'}" data-used="${esc(m.id)}">Net geëvolueerd</button>`}</div></div>`}).join('')||'<div class="card muted">Geen Mega gevonden.</div>';
+function renderMegas(){let n=new Date(),search=$('megaSearch').value.toLowerCase(),fil=$('megaFilter').value;let ms=db.megas.filter(m=>(m.name+' '+(m.types||[]).join(' ')).toLowerCase().includes(search));if(fil!=='all')ms=ms.filter(m=>{let k=stateAt(m,n).kind;return fil==='free'?k==='free':fil==='unknown'?k==='unknown':fil==='hold'?opportunity(m,dayStart(n)).kind==='hold':true});$('megaGrid').innerHTML=ms.map(m=>{let s=stateAt(m,n),o=opportunity(m,dayStart(n)),hold=o.kind==='hold',status=s.kind==='active'?'ACTIEF':hold?'BEWAREN':s.kind==='free'?'GRATIS':s.kind==='unknown'?'CONTROLEREN':s.kind==='waiting'?'COOLDOWN':'NIET BESCHIKBAAR';let desc=hold?'Voor '+o.event.name:s.msg;return `<div class="card mega"><div class="split"><h3>${esc(m.name)}</h3><span class="pill">L${m.level}</span></div><div class="meta">${esc((m.types||[]).join(' · '))}</div><div style="margin:9px 0"><span class="pill ${hold?'hold':cardStatus(s.kind)}">${esc(status)}</span></div><p class="tinytext muted">${esc(desc)} · Energy: ${m.energy==null?'onbekend':esc(m.energy)} ${m.level>0?'· '+coolDays(m)+' dagen CD':''}</p><div class="cmds"><button class="btn small ghost" data-edit="${esc(m.id)}">Instellen</button>${activeMega(m)&&s.kind==='unknown'?`<button class="btn small cyan" data-verify="${esc(m.id)}">Is GRATIS</button>`:''}${s.kind==='active'?`<button class="btn small ghost" data-ended="${esc(m.id)}">Mega gestopt</button>`:`<button class="btn small ${hold?'ghost':'primary'}" data-used="${esc(m.id)}">Net geëvolueerd</button>`}</div></div>`}).join('')||(db.megas.length?'<div class="card muted">Geen Mega gevonden.</div>':'<div class="card">Nieuwe browser? Zet via Meer je back-up terug of voeg een Mega toe.</div>');
 $('typeCoverage').innerHTML=TYPES.map(t=>{let a=db.megas.filter(m=>activeMega(m)&&(m.types||[]).includes(t)).sort((x,y)=>+y.level-+x.level);return `<div class="typeCard"><b>${t}</b><span>${a.length?esc(a.slice(0,2).map(m=>m.name+' L'+m.level).join(' · ')):'Nog geen Mega'}</span></div>`}).join('')}
 function renderCustomEvents(){let a=db.events.filter(e=>e.manual||String(e.id||'').startsWith('customevent_'));$('customEvents').innerHTML=a.length?a.map(e=>`<div class="checkitem"><div><b>${esc(e.name)}</b><div class="muted tinytext">${esc(evSummary(e))}</div></div><button class="btn ghost small" data-edit-event="${esc(e.id)}">Wijzig</button></div>`).join(''):'<p class="tinytext muted">Nog geen eigen evenementen toegevoegd.</p>'}
-function render(){renderToday();renderPlan();renderMegas();renderCustomEvents()}
+function render(){preserve54(()=>{renderToday();renderPlan();renderMegas();renderCustomEvents()})}
 function activate(t){tab=t;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x.dataset.tab===t));document.querySelectorAll('.pane').forEach(x=>x.classList.toggle('active',x.id===t));window.scrollTo(0,0);}
 function pop(title,content){$('modalTitle').textContent=title;$('modalBody').innerHTML=content;$('dialog').classList.add('show')}
 function close(){ $('dialog').classList.remove('show')}
@@ -561,7 +546,7 @@ function mergeCommunityDaysV52(items){
   return [...clean,...communityDaysV52()].sort((a,b)=>String(a.start).localeCompare(String(b.start)));
 }
 
-const extra53={'armored-mewtwo':'Psychic',minior:'Rock/Flying',charmander:'Fire',starly:'Normal/Flying',grookey:'Grass',absol:'Dark',gible:'Dragon/Ground',delibird:'Ice/Flying',cryogonal:'Ice',vanillite:'Ice',tangela:'Grass','paldean-wooper':'Poison/Ground',bergmite:'Ice',plusle:'Electric',minun:'Electric',pikachu:'Electric',venusaur:'Grass/Poison',charizard:'Fire/Flying',blastoise:'Water',skarmory:'Steel/Flying',glalie:'Ice',falinks:'Fighting',lugia:'Psychic/Flying','ho-oh':'Fire/Flying',dialga:'Steel/Dragon',tornadus:'Flying',landorus:'Ground/Flying',thundurus:'Electric/Flying',jigglypuff:'Normal/Fairy',hoothoot:'Normal/Flying',wooloo:'Normal',dedenne:'Electric/Fairy',rolycoly:'Rock',sudowoodo:'Rock',tangrowth:'Grass',charjabug:'Bug/Electric',clodsire:'Poison/Ground',bagon:'Dragon',litten:'Fire',frigibax:'Dragon/Ice',raichu:'Electric',garchomp:'Dragon/Ground',rillaboom:'Grass',abra:'Psychic',aipom:'Normal',popplio:'Water'};
+const extra53={treecko:'Grass',froslass:'Ice/Ghost',snover:'Grass/Ice',snorunt:'Ice','galarian-darumaka':'Ice',machop:'Fighting',makuhita:'Fighting',mankey:'Fighting',scraggy:'Dark/Fighting','armored-mewtwo':'Psychic',minior:'Rock/Flying',charmander:'Fire',starly:'Normal/Flying',grookey:'Grass',absol:'Dark',gible:'Dragon/Ground',delibird:'Ice/Flying',cryogonal:'Ice',vanillite:'Ice',tangela:'Grass','paldean-wooper':'Poison/Ground',bergmite:'Ice',plusle:'Electric',minun:'Electric',pikachu:'Electric',venusaur:'Grass/Poison',charizard:'Fire/Flying',blastoise:'Water',skarmory:'Steel/Flying',glalie:'Ice',falinks:'Fighting',lugia:'Psychic/Flying','ho-oh':'Fire/Flying',dialga:'Steel/Dragon',tornadus:'Flying',landorus:'Ground/Flying',thundurus:'Electric/Flying',jigglypuff:'Normal/Fairy',hoothoot:'Normal/Flying',wooloo:'Normal',dedenne:'Electric/Fairy',rolycoly:'Rock',sudowoodo:'Rock',tangrowth:'Grass',charjabug:'Bug/Electric',clodsire:'Poison/Ground',bagon:'Dragon',litten:'Fire',frigibax:'Dragon/Ice',raichu:'Electric',garchomp:'Dragon/Ground',rillaboom:'Grass',abra:'Psychic',aipom:'Normal',popplio:'Water'};
 function distinct53(names){
  const seen=new Set();
  return names.filter(n=>{
@@ -600,7 +585,7 @@ function mergeVerifiedV51(items){
  add('winter','Winter Holiday','2026-12-22T10:00','2026-12-28T20:00','winter-holiday-2026',['Delibird','Vanillite','Cryogonal','Tangela','Paldean Wooper'],['Dedenne','Wooloo','Rolycoly','Sudowoodo','Tangrowth','Charjabug','Clodsire'],'Mega Glalie kan Super Max bereiken. Glalie Mega Energy via veldonderzoek en GO Pass.',{researchNames:['Swinub','Delibird','Cetoddle']});
  add('hatch','Chingling Hatch Day','2026-12-26T11:00','2026-12-26T17:00','chingling-hatch-day-2026',[],[],'2 km-eieren · 2× uitbroed-Candy en halve afstand, niet stapelbaar. Geen Mega-vangbonus voor eieren.',{eggNames:['Chingling']});
  add('ny','New Year’s 2027','2026-12-29T10:00','2027-01-04T20:00','new-years-2027',[],['Pikachu','Jigglypuff','Hoothoot'],'Veldonderzoek en vertakkend tijdonderzoek. Claim vóór 4 januari 20.00 uur. Ook speciale 2 km-eieren.',{researchNames:['Abra','Aipom','Popplio']});
- return data.sort((a,b)=>a.start.localeCompare(b.start));
+ return data.filter(e=>e.manual||!(/\bTBA\b/i.test(e.name)&&data.some(o=>o!==e&&!o.manual&&!/\bTBA\b/i.test(o.name)&&o.start.slice(0,10)===e.start.slice(0,10)&&['raid day','community day','hatch day','max battle day'].some(k=>o.name.toLowerCase().includes(k)&&e.name.toLowerCase().includes(k))))).sort((a,b)=>a.start.localeCompare(b.start));
 }
 function calendar53(d){
  return eventsFor(d,false).filter(e=>(!importantOnly||isMainEvent(e)||/shadow raids/i.test(e.name))&&!(dayKey(d)==='2026-12-19'&&!e.manual&&/in mega raids|in 5.star raid battles|in shadow raids/i.test(e.name))).sort((a,b)=>a.start.localeCompare(b.start));
@@ -623,8 +608,12 @@ function compare53(names,t){
 }
 function panel53(d){
  const list=calendar53(d);if(!list.length)return '';
- let html='<div class="card soft" style="margin-top:14px;overflow-wrap:anywhere"><h3>Evenementen · '+esc(fmtDay(d))+'</h3><p class="tinytext muted">Actieve of gratis Mega’s eerst. Soorten wegen even zwaar. XL vergelijkt bonus × dekking. Status op basis van je registraties, zonder geplande wissels. Alleen de wilde vangsten tellen mee voor de automatische rotatie.</p>';
- for(let e of list){
+ let html='<div class="timeline54"><h3>Evenementen</h3>';
+ const weight=e=>dt(e.end)<=new Date()?-1:dt(e.end)-dt(e.start)<=86400000?2:e.wildNames?.length?1:0;
+ list.sort((a,b)=>weight(b)-weight(a));
+ const long=list.filter(e=>weight(e)===0&&/raid/i.test(e.name));
+ for(let e of [...list.filter(e=>!long.includes(e)),...long]){
+  if(e===long[0])html+='<details><summary>Doorlopende raids ('+long.length+')</summary>';
   const a=dt(e.start),b=dt(e.end),t=new Date(Math.max(+a,+dayStart(d),Date.now()));
   let raids=e.raidNames||[];
   if(!raids.length&&/raid/i.test(e.name)){
@@ -634,7 +623,7 @@ function panel53(d){
   }
   const time=fmtTime(a)+' – '+(dayKey(a)!==dayKey(b)?fmtDay(b)+' ':'')+fmtTime(b);
   const pending=/2027-01-0[29]/.test(e.start)&&!raids.length&&!e.wildTypes?.length;
-  html+='<div class="mini"><b>'+esc(e.name)+'</b><p class="tinytext">'+esc(fmtDay(a)+' · '+time)+(t>=b?' · afgelopen':pending?' · tijd voorlopig, Pokémon onbekend':'')+'</p>';
+  html+='<details data-key="'+esc(e.id)+'"><summary>'+esc(e.name)+'<small>'+esc(dayKey(a)===dayKey(b)?time:'t/m '+fmtDay(b)+' · '+fmtTime(b))+(t>=b?' · afgelopen':pending?' · voorlopig':'')+'</small></summary><p class="tinytext muted">'+esc(fmtDay(a)+' · '+time)+'</p>';
   if(e.eggNames?.length)html+='<p class="tinytext">Eieren: '+esc(e.eggNames.join(', '))+'</p>';if(e.bonus)html+='<p class="tinytext muted">'+esc(e.bonus)+'</p>';
   for(const [label,names] of [['Wild',e.wildNames],['Raidvangst',raids],['Research',e.researchNames]]){
    if(!names?.length||e.info53)continue;
@@ -644,9 +633,9 @@ function panel53(d){
    html+='</details>';
   }
   if(e.source&&/^https:\/\//.test(e.source))html+='<a class="tinytext" target="_blank" rel="noopener noreferrer" href="'+esc(e.source)+'">'+(e.checked53?'Pokémon GO · aangevuld 14 dec.':'Evenementbron')+'</a>';
-  html+='</div>';
+  html+='</details>';
  }
- return html+'</div>';
+ return html+(long.length?'</details>':'')+'</div>';
 }
 
 async function syncFeed(){
@@ -706,6 +695,7 @@ function setFeedStatus(err=''){
   const v51Added=verifiedCountV51();if(v51Added)message+=' · '+v51Added+' gecontroleerde decemberaanvullingen';$('feedStatus').textContent=message;
   $('feedStatus').className='notice '+(feedState==='ok'?'':'warn');
   $('feedDetail').textContent=message;
+  if(feedState==='error')renderToday();
   const trust=$('v3TrustSummary');
   if(trust&&(feedState==='warning'||feedState==='error'))trust.open=true;
   renderTrustV3();
@@ -1263,22 +1253,18 @@ function renderToday(){
   const cycleText=cycles.length?`<p class="tinytext muted"><b>Gratis levelen:</b> ${cycles.length} Mega(s) onder Max Level. Raadpleeg de dagplanning voor de volgorde.${cycles.some(c=>c.quick)?' Bij snelle rotaties is een echte wissel naar de volgende Mega nodig; anders begint de cooldown later.':''}</p>`:
     `<p class="tinytext muted"><b>Gratis levelen:</b> geen extra levelstappen gepland. Max en Super Max tellen niet mee, maar zijn nog wel bruikbaar voor vangbonussen en rotatie.</p>`;
   const recommended=known.find(m=>m.name===advice.title)||null;
-  $('todayMain').innerHTML=
-    `<div class="kicker">V5.3 · zelfstandige versie</div>`+
-    `<div class="v31action"><span class="pill ${klass}">${esc(badge)}</span></div>`+
-    `<div class="actionTitle v40title">${esc(advice.title)}</div>`+
-    (recommended&&!event?megaUseMarkupV41(recommended,now,'rotation'):'')+
-    (event?`<p class="tinytext"><b>Lopend evenement:</b> ${esc(event.name)}</p>`:'')+
-    `<p class="v40reason">${esc(advice.message)}</p>`+
-    (event?confidenceMarkupV37(event):'')+
-    (event&&recommended?eventChoiceMarkupV42({e:event,t:now},{kind:advice.kind==='active'?'active':'event',m:recommended}):'')+
-    `<div class="v40notice">Dit is een vrijblijvend advies, geen automatische Mega Evolution. Controleer de gratis status in Pokémon GO en registreer alleen een echte activatie.</div>`+
-    (futureText?`<details class="v40details"><summary>Waarom Megas voor later beschikbaar blijven</summary><ul>${futureText}</ul><p class="tinytext muted">Voorlopige 30-dagenplanning: een echte Mega Evolution kan de volgorde veranderen.</p></details>`:'')+
-    rotationText+
-    `<details class="v40details"><summary>Gratis Mega-levelen (alleen onder Max)</summary>${cycleText}${cycles.length?`<p class="tinytext muted">${esc(cycles.map(c=>c.m.name).join(' · '))}</p>`:''}</details>`+
-    (sessions?`<details class="v40details"><summary>Evenementen vandaag</summary>${sessions}</details>`:'')+
-    `<div class="controls v40controls"><button type="button" class="btn cyan small" data-v40-refresh>Advies vernieuwen</button><button type="button" class="btn ghost small" data-tabtarget="plan">Hele planning</button></div>`;
-  $('todayMain').innerHTML+=panel53(now);
+  const first=db.events.filter(e=>isMainEvent(e)&&dt(e.start)>now&&dt(e.start)<daysAfter(dayStart(now),30)&&/spotlight|community day|raid day|raid hour|hatch day|max battle day/i.test(e.name)).sort((a,b)=>dt(a.start)-dt(b.start))[0];
+  const nextSlot=first?{slot:{t:dt(first.start),e:first}}:null;
+  $('todayMain').innerHTML='<span class="pill '+klass+'">'+esc(badge)+'</span><div class="actionTitle">'+esc(advice.title)+'</div>'+
+    (event?'<p>'+esc(event.name)+'</p>':'')+
+    (!known.length?'<button class="btn cyan" data-tabtarget="megas">Voeg je eerste Mega toe</button>':'')+
+    (recommended?'<button class="btn small" data-openmega="'+esc(recommended.id)+'">Bekijk Mega</button>':'')+
+    '<details class="v40details"><summary>Waarom dit advies?</summary><p>'+esc(advice.message)+'</p>'+
+    (event?confidenceMarkupV37(event):'')+(event&&recommended?eventChoiceMarkupV42({e:event,t:now},{kind:advice.kind==='active'?'active':'event',m:recommended}):'')+rotationText+
+    (sessions?'<details><summary>Speelmomenten</summary>'+sessions+'</details>':'')+'</details>'+
+    (nextSlot?'<button class="next54" data-day="'+dayKey(nextSlot.slot.t)+'">Volgende · '+esc(fmtDay(nextSlot.slot.t)+' '+fmtTime(nextSlot.slot.t))+'<br><b>'+esc(nextSlot.slot.e.name)+'</b> →</button>':'')+
+    panel53(now)+'<div class="controls"><button class="btn small ghost" data-v40-refresh>Vernieuwen</button><button class="btn small cyan" data-tabtarget="plan">Planning</button></div>';
+  if(feedState!=='ok')$('todayMain').innerHTML+='<p class="tinytext alert">'+(feedState==='laden'?'Bron laden…':'Bron niet live · controleer Meer')+'</p>';
   $('todayStats').innerHTML=
     `<div class="metric"><small>Nu GRATIS volgens registratie</small><strong>${free.length}</strong></div>`+
     `<div class="metric"><small>Cooldown nog onbekend</small><strong>${unknown.length}</strong></div>`;
@@ -1294,10 +1280,10 @@ function renderToday(){
   $('unknownList').innerHTML=unknown.slice(0,6).map(m=>
     `<div class="mini"><div class="row between"><b>${esc(m.name)}</b><button class="btn small ghost" data-cooldown="${esc(m.id)}">Cooldown invoeren</button></div></div>`).join('')||
     '<div class="mini muted">Geen onbekende cooldowns.</div>';
-  // V5.3: show sections that need action initially, but preserve later user choices.
+  // V5.4: show sections that need action initially, but preserve later user choices.
   for(const [id,show] of [['v47Cycle',cycles.length>0],['v47Unknown',unknown.length>0]]){
     const fold=$(id);
-    if(fold&&!fold.dataset.v47Ready){fold.open=show;fold.dataset.v47Ready='1';}
+    if(fold&&!fold.dataset.v47Ready){fold.open=false;fold.dataset.v47Ready='1';}
   }
 }
 function renderPlan(){
@@ -1305,9 +1291,11 @@ function renderPlan(){
   for(const v of plan){
     const a=v.action,cycles=v.cycles;
     const agenda=calendar53(v.day);if(!agenda.length&&importantOnly&&!v.slots.length&&!cycles.length&&a.kind==='none')continue;
-    const summary=agenda.length?agenda.map(e=>esc(e.name)).join(' · '):v.slots.length?`${v.slots.length} gepland(e) eventmoment(en)`:cycles.length?'Gratis Mega-levelen (onder Max)':'Geen groot evenement';
-    const details=v.actions.map(x=>`<div class="v47planLine"><b>${esc(plannedStatusV34(x.action)+(x.action.m?' · '+x.action.m.name:''))}</b><span>${esc(x.slot.e.name)} · ${esc(slotTimeV34(x.slot))}${x.action.m?' · '+(+x.action.m.level>=2?'XL + gewone Candy':'Gewone Candy'):''}</span></div>`).join('');
-    rows.push(`<div class="scheduleEntry"><div class="dateBadge">${esc(new Intl.DateTimeFormat('nl-NL',{weekday:'short'}).format(v.day))}<strong>${v.day.getDate()}</strong>${esc(new Intl.DateTimeFormat('nl-NL',{month:'short'}).format(v.day))}</div><div><div class="tinytext muted">${summary}</div>${details||`<div class="v31action"><span class="pill ${actionClassV31(a)}">${plannedStatusV34(a)}</span>${a.m?esc(a.m.name):''}</div>`}${cycles.length?`<div class="v32compact">${cycles.length}× gratis Mega-levelen (Base/High): ${esc(cycles.slice(0,5).map(x=>x.m.name).join(' · '))}</div>`:''}<button class="btn small ghost" data-day="${v.key}">Bekijk dag →</button></div></div>`);
+    const top=agenda.slice().sort((a,b)=>Number(dt(b.end)-dt(b.start)<=86400000)-Number(dt(a.end)-dt(a.start)<=86400000)||eventPriorityV31(b)-eventPriorityV31(a)||Number(!!b.catch)-Number(!!a.catch)||dt(b.start)-dt(a.start))[0];
+    const summary=top?esc((dt(top.end)-dt(top.start)<=86400000?fmtTime(dt(top.start))+' · ':'')+top.name)+(agenda.length>1?' · +'+(agenda.length-1):''):'Gratis levelen';
+    const pick=v.actions.find(x=>x.slot.e===top)||v.actions[0];
+    const details=pick?'<p>'+esc(fmtTime(pick.slot.t)+' · '+plannedStatusV34(pick.action)+(pick.action.m?' · '+pick.action.m.name:'')+(pick.slot.e!==top?' · '+pick.slot.e.name:''))+'</p>':top?'<p>'+esc(dayKey(dt(top.start))===v.key?fmtTime(dt(top.start)):'t/m '+fmtDay(dt(top.end)))+'</p>':'';
+    rows.push(`<div class="scheduleEntry"><div class="dateBadge">${esc(new Intl.DateTimeFormat('nl-NL',{weekday:'short'}).format(v.day))}<strong>${v.day.getDate()}</strong>${esc(new Intl.DateTimeFormat('nl-NL',{month:'short'}).format(v.day))}</div><div><div class="name">${summary}</div>${details||`<div class="v31action"><span class="pill ${actionClassV31(a)}">${plannedStatusV34(a)}</span>${a.m?esc(a.m.name):''}</div>`}${cycles.length?`<div class="v32compact">${cycles.length}× gratis Mega-levelen (Base/High): ${esc(cycles.slice(0,1).map(x=>x.m.name).join(' · ') + (cycles.length>1?' …':''))}</div>`:''}<button class="btn small ghost" data-day="${v.key}">Bekijk dag →</button></div></div>`);
   }
   $('agendaList').innerHTML=rows.join('')||'<div class="card">Geen belangrijke evenementen of gratis evoluties gepland.</div>';
   const start=dayStart(new Date());
@@ -1320,7 +1308,7 @@ function renderDay(){
   const v=buildPlanV31().find(x=>x.key===selected);
   const acts=v?.actions||[],cycles=v?.cycles||[];
   let html=`<div class="card"><h2>${esc(new Intl.DateTimeFormat('nl-NL',{weekday:'long',day:'numeric',month:'long'}).format(d))}</h2><p class="tinytext muted">Evenementen op volgorde. Een Mega-wissel beëindigt de vorige bonus.</p>`;
-  for(const {slot,action} of acts)html+=`<div class="mini"><b>${esc(slotTimeV34(slot))} · ${esc(slot.e.name)}</b><p><span class="pill ${actionClassV31(action)}">${esc(plannedStatusV34(action))}</span> ${action.m?esc(action.m.name):'Geen zekere Mega'}</p><p class="tinytext muted">${esc(eventOrderLabelV41(slot.e))}</p>${action.m?eventChoiceMarkupV42(slot,action):''}<p class="tinytext muted">${esc(action.reason)}</p>${confidenceMarkupV37(slot.e)}<details class="v47micro"><summary>Details uit de evenementbron</summary><div class="v3meta">${eventEvidence(slot.e)}</div></details></div>`;
+  for(const {slot,action} of acts)html+=`<div class="mini"><b>${esc(slotTimeV34(slot))} · ${esc(slot.e.name)}</b><p><span class="pill ${actionClassV31(action)}">${esc(plannedStatusV34(action))}</span> ${action.m?esc(action.m.name):'Geen zekere Mega'}</p><details><summary>Advies toelichten</summary><p class="tinytext muted">${esc(eventOrderLabelV41(slot.e))}</p>${action.m?eventChoiceMarkupV42(slot,action):''}<p class="tinytext muted">${esc(action.reason)}</p>${confidenceMarkupV37(slot.e)}<details class="v47micro"><summary>Details uit de evenementbron</summary><div class="v3meta">${eventEvidence(slot.e)}</div></details></details></div>`;
   if(!acts.length)html+='<p class="muted">Geen bevestigde wilde Pokémon voor de optimalisatie. Dit betekent niet dat er geen evenementen zijn; controleer de evenementenkalender.</p>';
   if(cycles.length){html+=`<div class="v32cycle"><b>${cycles.length} gratis Mega-levelstappen (alleen Base/High)</b><p class="v32step">Vóór het eerste evenement, of op een rustige dag. Activeer verschillende Megas achter elkaar.${cycles.some(c=>c.quick)?' Voor snelle rotaties is een echte wissel naar de volgende Mega nodig. Zonder die wissel begint de cooldown later.':''}</p><ol class="v32queue">`;for(const c of cycles)html+=`<li><b>${esc(c.m.name)}</b> · ${esc(levelProgressV31(c.m))}${c.quick?' · Alleen bij direct doorwisselen':''}</li>`;html+='</ol></div>'}
   if(!cycles.length)html+='<p class="tinytext muted">Geen extra Mega-levelstappen gepland. Max en Super Max blijven wel bruikbaar voor vangbonussen en rotatie.</p>';
@@ -1381,7 +1369,7 @@ function renderMegas(){
     const status=s.kind==='active'?'ACTIEF':hold?'BEWAREN':s.kind==='free'?'GRATIS':s.kind==='unknown'?'CONTROLEREN':s.kind==='waiting'?'COOLDOWN':'NIET BESCHIKBAAR';
     const message=hold?'Bewaar voor een aankomend belangrijk evenement':s.msg;
     const purpose=megaUseMarkupV41(m,n,'rotation');
-    return `<div class="card mega"><div class="split"><h3>${esc(m.name)}</h3><span class="pill">L${m.level}</span></div><div class="meta">${esc((m.types||[]).join(' · '))}</div><div style="margin:9px 0"><span class="pill ${hold?'hold':actionClassV31({kind:s.kind==='free'?'event':s.kind==='waiting'?'waiting':s.kind})}">${esc(status)}</span></div>${purpose}${megaTimerMarkupV36(m,s,n)}<p class="tinytext muted">${esc(message)} · Energy ${m.energy==null?'onbekend':esc(m.energy)}</p><p class="v31progress">${esc(levelProgressV31(m))}</p><div class="cmds"><button class="btn small ghost" data-edit="${esc(m.id)}">Instellen</button>${activeMega(m)?`<button class="btn small ghost" data-cooldown="${esc(m.id)}">Cooldown</button>`:''}${activeMega(m)&&s.kind==='unknown'?`<button class="btn small cyan" data-verify="${esc(m.id)}">Is GRATIS</button>`:''}${s.kind==='active'?`<button class="btn small ghost" data-ended="${esc(m.id)}">Mega gestopt</button>`:`<button class="btn small ${hold?'ghost':'primary'}" data-used="${esc(m.id)}">Net geëvolueerd</button>`}</div></div>`;
+    return `<div class="card mega"><div class="split"><h3>${esc(m.name)}</h3><span class="pill">L${m.level}</span></div><div class="meta">${esc((m.types||[]).join(' · '))}</div><div style="margin:9px 0"><span class="pill ${hold?'hold':actionClassV31({kind:s.kind==='free'?'event':s.kind==='waiting'?'waiting':s.kind})}">${esc(status)}</span></div>${megaTimerMarkupV36(m,s,n)}<details data-key="${esc(m.id)}"><summary>Voortgang en instellingen</summary>${purpose}<p class="tinytext muted">${esc(message)} · Energy ${m.energy==null?'onbekend':esc(m.energy)}</p><p class="v31progress">${esc(levelProgressV31(m))}</p><div class="cmds"><button class="btn small ghost" data-edit="${esc(m.id)}">Instellen</button>${activeMega(m)?`<button class="btn small ghost" data-cooldown="${esc(m.id)}">Cooldown</button>`:''}${activeMega(m)&&s.kind==='unknown'?`<button class="btn small cyan" data-verify="${esc(m.id)}">Is GRATIS</button>`:''}${s.kind==='active'?`<button class="btn small ghost" data-ended="${esc(m.id)}">Mega gestopt</button>`:`<button class="btn small ${hold?'ghost':'primary'}" data-used="${esc(m.id)}">Net geëvolueerd</button>`}</div></details></div>`;
   }).join('')||'<div class="card muted">Geen Mega gevonden.</div>';
   $('typeCoverage').innerHTML=TYPES.map(t=>{let a=db.megas.filter(m=>activeMega(m)&&(m.types||[]).includes(t)).sort((x,y)=>+y.level-+x.level);return `<div class="typeCard"><b>${t}</b><span>${a.length?esc(a.slice(0,2).map(m=>m.name+' L'+m.level).join(' · ')):'Nog geen Mega'}</span></div>`}).join('');
   const upcoming=db.megas.filter(activeMega).map(m=>({m,s:stateAt(m,n),ready:freeAt(m)}))
@@ -1567,6 +1555,44 @@ function eventEvidence(e){
 
 document.body.addEventListener('click',e=>{let t=e.target.closest('[data-tabtarget],[data-day],[data-used],[data-ended],[data-verify],[data-edit],[data-openmega],[data-edit-event]');if(!t)return;if(t.dataset.tabtarget)activate(t.dataset.tabtarget);if(t.dataset.day){selected=t.dataset.day;activate('plan');renderPlan();$('dayDetail').scrollIntoView({block:'start',behavior:'smooth'})}if(t.dataset.used)markEvolved(t.dataset.used);if(t.dataset.ended)markEnded(t.dataset.ended);if(t.dataset.verify)markFree(t.dataset.verify);if(t.dataset.edit)editMega(t.dataset.edit);if(t.dataset.openmega){activate('megas');editMega(t.dataset.openmega)}if(t.dataset.editEvent)editEvent(t.dataset.editEvent)});
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>activate(b.dataset.tab));$('megaSearch').oninput=renderMegas;$('megaFilter').onchange=renderMegas;$('addMega').onclick=()=>editMega(null);$('addEvent').onclick=()=>editEvent(null);$('closeModal').onclick=close;$('dialog').onclick=e=>{if(e.target===$('dialog'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});$('goalXL').onclick=()=>{goal='xl';localStorage.setItem('pogo-mega-goal',goal);render()};$('goalLevel').onclick=()=>{goal='level';localStorage.setItem('pogo-mega-goal',goal);render()};$('onlyImportant').onchange=v=>{importantOnly=v.target.checked;renderPlan()};$('refreshFeed').onclick=syncFeed;$('forceSync').onclick=syncFeed;$('showAllEvents').onclick=()=>{let el=$('allEventsList'),visible=el.style.display!=='none';el.style.display=visible?'none':'block';if(!visible)renderAllEvents()};$('exportBackup').onclick=()=>download('Pokemon_GO_Mega_Backup_'+dayKey(new Date())+'.json',JSON.stringify({version:3,exported:new Date().toISOString(),megas:db.megas,events:db.events},null,2));$('importBackup').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{let f=e.target.files?.[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!Array.isArray(d.megas)||!Array.isArray(d.events))throw Error('ongeldig back-upbestand');if(confirm('Wil je je huidige Mega-gegevens vervangen door de back-up?')){db={megas:d.megas,events:mergeVerifiedV51(d.events.map(safeLegacyV3))};save()}}catch(err){alert('Back-up kon niet worden gelezen: '+err.message)}e.target.value=''};
-db.events=mergeVerifiedV51(db.events.map(safeLegacyV3));render();renderTrustV3();syncFeed();setInterval(()=>{renderToday();renderPlan();renderMegas();renderTrustV3()},60000);
+function preserve54(fn){
+ const expanded=new Set();
+ const key=d=>[d.closest('.pane')?.id,d.closest('[data-key]')?.dataset.key,d.querySelector('summary')?.textContent].join('|');
+ document.querySelectorAll('details[open]').forEach(d=>expanded.add(key(d)));
+ fn();
+ document.querySelectorAll('details').forEach(d=>{if(expanded.has(key(d)))d.open=true});
+}
+function skForm54(values=[]){
+ const old=db.megas.find(m=>/s[ck]armory/i.test(m.name));
+ if(old){activate('megas');editMega(old.id);return}
+ const [energy='',days='',hours='',cost='',instant='']=values;
+ pop('Mega Skarmory',`<form id="skForm54"><p>Steel · Flying · Base · 1/7 evolutiedagen</p><p class="tinytext muted">Controleer de resterende rusttijd in Pokémon GO. De teller begint bij opslaan. Laat beide tijdvelden leeg als de rusttijd onbekend is.</p><div class="formGrid">${formField('Mega Energy','energy',energy,'number')}${formField('Dagen','days',days,'number')}${formField('Uren','hours',hours,'number')}</div><p class="tinytext muted">${cost&&instant?'Op de foto: evolueren '+esc(cost)+' · direct levelen '+esc(instant)+' Energy. Geen afschrijving.':''}</p><div class="controls"><button type="submit" class="btn cyan">Lokaal toevoegen</button><button type="button" class="btn ghost" id="cancel54">Annuleren</button></div></form>`);
+ $('cancel54').onclick=close;
+ $('skForm54').onsubmit=e=>{
+  e.preventDefault();const f=new FormData(e.target),a=f.get('days'),b=f.get('hours'),en=f.get('energy');
+  const valid=(n,max)=>n!==''&&Number.isInteger(+n)&&+n>=0&&+n<=max;
+  if((en!==''&&!valid(en,999999))||((a!==''||b!=='')&&(!valid(a,7)||!valid(b,23)||+a*24+(+b)>168)))return alert('Controleer Energy, dagen en uren (0–23).');
+  if(db.megas.some(m=>/s[ck]armory/i.test(m.name)))return;
+  const m={id:'skarmory_'+Date.now(),name:'Mega Skarmory',types:['Steel','Flying'],level:1,energy:en===''?null:+en,uses:1,owned:true,last:'',note:cost&&instant?'Bij invoer: evolutie '+cost+' Energy, direct levelen '+instant+' Energy.':''};
+  if(a!==''){
+   const h=Number(a)*24+Number(b);
+   if(h)m.readyOverrideAt=localDatetime(new Date(Date.now()+h*3600000));
+   else if(confirm('Is de Mega Evolution nu GRATIS in Pokémon GO?'))m.freeVerifiedAt=new Date().toISOString();else return;
+  }
+  db.megas.push(m);
+  try{localStorage.setItem(KEY,JSON.stringify(db))}catch(err){db.megas.pop();alert('Niet opgeslagen. Controleer je browseropslag.');return}
+  close();$('megaFilter').value='all';$('megaSearch').value='Skarmory';render();activate('megas');
+ };
+}
+$('sk54').onclick=()=>skForm54();
+function localImport54(){
+ const found=/^#skarmory=(\d{1,6}),(\d),(\d{1,2}),(\d{1,5}),(\d{1,5})$/.exec(location.hash);
+ if(!found)return;
+ try{history.replaceState(null,'',location.pathname+location.search)}catch{}
+ skForm54(found.slice(1));
+}
+window.addEventListener('hashchange',localImport54);
+
+db.events=mergeVerifiedV51(db.events.map(safeLegacyV3));render();renderTrustV3();syncFeed();localImport54();setInterval(()=>{render();renderTrustV3()},60000);
 })();
 </script></body></html>
