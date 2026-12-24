@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:27:24+00:00",
+  "updated": "2026-12-24T12:36:12+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -63,42 +63,6 @@
       "category": "event",
       "source": "https://leekduck.com/events/earn-xp-every-day/",
       "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_c559fb253aa22f",
-      "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "start": "2026-12-15T22:00",
-      "end": "2026-12-22T22:00",
-      "types": [],
-      "bonus": "The Ultra League: Mega Edition and Holiday Cup: Great League Edition will run from December 15, 2026, at 1:00 p.m. to December 22, 2026, at 1:00 p.m. PT.",
-      "category": "event",
-      "source": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_7f585908b6a506",
-      "name": "Ho-Oh in 5-star Raid Battles",
-      "start": "2026-12-16T06:00",
-      "end": "2026-12-22T22:00",
-      "types": [],
-      "bonus": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_21bc3abf49f277",
-      "name": "Mega Skarmory in Mega Raids",
-      "start": "2026-12-16T06:00",
-      "end": "2026-12-22T22:00",
-      "types": [],
-      "bonus": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
