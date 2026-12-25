@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:36:12+00:00",
+  "updated": "2026-12-25T12:22:17+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -112,18 +112,6 @@
       "bonus": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.",
       "category": "raid",
       "source": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_ed3ebdf76d9e18",
-      "name": "Lugia Raid Hour",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T19:00",
-      "types": [],
-      "bonus": "A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/raidhour20261223/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
