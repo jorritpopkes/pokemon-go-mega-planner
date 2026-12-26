@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:22:17+00:00",
+  "updated": "2026-12-26T11:46:11+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -112,18 +112,6 @@
       "bonus": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.",
       "category": "raid",
       "source": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_b781be70a90c53",
-      "name": "Delibird Spotlight Hour",
-      "start": "2026-12-24T18:00",
-      "end": "2026-12-24T19:00",
-      "types": [],
-      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
-      "category": "event",
-      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
