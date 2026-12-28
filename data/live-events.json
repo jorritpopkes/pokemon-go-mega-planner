@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:53:23+00:00",
+  "updated": "2026-12-28T14:30:49+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -128,18 +128,6 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_4d88796c19963a",
-      "name": "Chingling Hatch Day",
-      "start": "2026-12-26T11:00",
-      "end": "2026-12-26T17:00",
-      "types": [],
-      "bonus": "1/2 Egg Hatch Distance*; 1/4 Egg Hatch Distance*; 2× Candy from hatching Eggs*",
-      "category": "event",
-      "source": "https://leekduck.com/events/chingling-hatch-day-2026/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
       "id": "live_3756a8b45ffc43",
       "name": "Dynamax Magikarp during Max Monday",
       "start": "2026-12-28T06:00",
@@ -157,7 +145,7 @@
       "start": "2026-12-29T10:00",
       "end": "2027-01-04T20:00",
       "types": [],
-      "bonus": "Increased chance to encounter Shiny Abra; Shiny Aipom; and Shiny Popplio from Field Research and Timed Research",
+      "bonus": "Increased chance to encounter Shiny Abra, Shiny Aipom, and Shiny Popplio from Field Research and Timed Research",
       "category": "event",
       "source": "https://leekduck.com/events/new-years-2027/",
       "catch": true,
