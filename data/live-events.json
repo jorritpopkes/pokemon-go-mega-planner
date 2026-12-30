@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:41:27+00:00",
+  "updated": "2026-12-30T12:56:25+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -66,20 +66,6 @@
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
-      "id": "live_432fd373601910",
-      "name": "Winter Holiday 2026",
-      "start": "2026-12-22T10:00",
-      "end": "2026-12-28T20:00",
-      "types": [
-        "Ice"
-      ],
-      "bonus": "1.5× XP from Raid Battles; 1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event; GO Pass Deluxe: 2× Stardust from opening Gifts",
-      "category": "event",
-      "source": "https://leekduck.com/events/winter-holiday-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
       "id": "live_9b2fd5b469531b",
       "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
       "start": "2026-12-22T22:00",
@@ -113,30 +99,6 @@
       "category": "raid",
       "source": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
       "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_24e35a86788b61",
-      "name": "Holiday Gift Timed Research",
-      "start": "2026-12-25T00:00",
-      "end": "2026-12-28T20:00",
-      "types": [],
-      "bonus": "Log in to Pokémon GO on Friday, December 25, 2026, to receive the Holiday Gift Timed Research announced in the in-game news.",
-      "category": "event",
-      "source": "https://leekduck.com/events/holiday-gift-timed-research/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_3756a8b45ffc43",
-      "name": "Dynamax Magikarp during Max Monday",
-      "start": "2026-12-28T06:00",
-      "end": "2026-12-28T21:00",
-      "types": [],
-      "bonus": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.",
-      "category": "event",
-      "source": "https://leekduck.com/events/max-mondays-2026-12-28/",
-      "catch": false,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
