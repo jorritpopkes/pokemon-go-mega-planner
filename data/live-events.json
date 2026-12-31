@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:56:25+00:00",
+  "updated": "2026-12-31T13:15:27+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -63,42 +63,6 @@
       "category": "event",
       "source": "https://leekduck.com/events/earn-xp-every-day/",
       "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_9b2fd5b469531b",
-      "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "start": "2026-12-22T22:00",
-      "end": "2026-12-29T22:00",
-      "types": [],
-      "bonus": "The Master League: Mega Edition and Holiday Cup: Great League Edition will run from December 22, 2026, at 1:00 p.m. to December 29, 2026, at 1:00 p.m. PT.",
-      "category": "event",
-      "source": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-      "catch": false,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_83e5486f9023d1",
-      "name": "Lugia in 5-star Raid Battles",
-      "start": "2026-12-23T06:00",
-      "end": "2026-12-29T22:00",
-      "types": [],
-      "bonus": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
-    },
-    {
-      "id": "live_520e0fff8bbfb3",
-      "name": "Mega Glalie in Mega Raids",
-      "start": "2026-12-23T06:00",
-      "end": "2026-12-29T22:00",
-      "types": [],
-      "bonus": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.",
-      "category": "raid",
-      "source": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-      "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
