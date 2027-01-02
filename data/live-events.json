@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:46:27+00:00",
+  "updated": "2027-01-02T12:23:25+00:00",
   "source": "https://pokelitee.github.io/leak-duck/events.json",
   "events": [
     {
@@ -114,18 +114,6 @@
       "source": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
       "catch": true,
       "notes": "Automatically sourced from Leek Duck via Leak Duck. Boosted types inferred from named Pokémon; confirm event details."
-    },
-    {
-      "id": "live_92b211d2a362b0",
-      "name": "Plusle and Minun Spotlight Hour",
-      "start": "2026-12-31T18:00",
-      "end": "2026-12-31T19:00",
-      "types": [],
-      "bonus": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.",
-      "category": "event",
-      "source": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-      "catch": true,
-      "notes": "Automatically sourced from Leek Duck via Leak Duck. Featured types not recognized or not announced yet; check source before choosing a Mega."
     },
     {
       "id": "live_23a3d2614f3df2",
